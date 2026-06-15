@@ -1,0 +1,2447 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://www.programiz.com/sql/online-compiler
+Subject: Online SQL Editor
+Date: Wed, 3 Sep 2025 10:09:20 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----"
+
+
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-1CD2B9973020D4AEAAFDC32C4BBB5835@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.programiz.com/sql/online-compiler
+
+<!DOCTYPE html><html data-theme=3D"light" style=3D"color-scheme: light;"><h=
+ead><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8=
+"><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-44c7051f-b740-=
+484f-b8af-70a73aaacee0@mhtml.blink" /><link rel=3D"stylesheet" type=3D"text=
+/css" href=3D"cid:css-a000386d-11b8-4eeb-ae41-c73be9583e3d@mhtml.blink" /><=
+meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.0=
+, maximum-scale=3D1.0, user-scalable=3D0" data-next-head=3D""><title data-n=
+ext-head=3D"">Online SQL Editor</title><link type=3D"image/png" rel=3D"shor=
+tcut icon" href=3D"https://cdn.programiz.com/sites/tutorial2program/files/p=
+rogramiz-favicon_3.png"><link rel=3D"preconnect" href=3D"https://cmp.unicon=
+sent.com/"><link rel=3D"dns-prefetch" href=3D"https://cmp.uniconsent.com/">=
+<meta name=3D"description" content=3D"The best SQL Editor to Run SQL querie=
+s online for free."><link data-next-font=3D"" rel=3D"preconnect" href=3D"ht=
+tps://www.programiz.com/" crossorigin=3D"anonymous"><link rel=3D"preload" h=
+ref=3D"https://www.programiz.com/sql/online-compiler/_next/static/css/942a5=
+145018ad72c.css" as=3D"style"><link rel=3D"preload" href=3D"https://www.pro=
+gramiz.com/sql/online-compiler/_next/static/css/c77a729866390d29.css" as=3D=
+"style"><meta itemprop=3D"name" content=3D"SQL Online Editor"><meta itempro=
+p=3D"description" content=3D"The best SQL Editor to Run SQL queries online =
+for free."><meta itemprop=3D"image" content=3D"https://cdn.programiz.com/si=
+tes/tutorial2program/files/sql-editor-preview.png"><link rel=3D"stylesheet"=
+ href=3D"https://www.programiz.com/sql/online-compiler/_next/static/css/942=
+a5145018ad72c.css" data-n-g=3D""><link rel=3D"stylesheet" href=3D"https://w=
+ww.programiz.com/sql/online-compiler/_next/static/css/c77a729866390d29.css"=
+ data-n-p=3D""><link rel=3D"preconnect" href=3D"https://cmp.uniconsent.com/=
+"><link rel=3D"preload" href=3D"https://floor.pbxai.com/?pubxId=3D5f4a4498-=
+4f1f-48c2-94fc-26ecfea898d8&amp;page=3Dhttps://www.programiz.com/sql/online=
+-compiler" as=3D"fetch" crossorigin=3D"true"><meta http-equiv=3D"origin-tri=
+al" content=3D"AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH=
+5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5=
+ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleH=
+BpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=3D=3D"><meta http-equiv=3D=
+"origin-trial" content=3D"Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr=
+7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2ds=
+ZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGV=
+wcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=3D=3D">=
+<meta http-equiv=3D"origin-trial" content=3D"A9nrunKdU5m96PSN1XsSGr3qOP0lvP=
+FUB2AiAylCDlN5DTl17uDFkpQuHj1AFtgWLxpLaiBZuhrtb2WOu7ofHwEAAACKeyJvcmlnaW4iO=
+iJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0=
+aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1R=
+oaXJkUGFydHkiOnRydWV9"><meta http-equiv=3D"origin-trial" content=3D"A93bovR=
++QVXNx2/38qDbmeYYf1wdte9EO37K9eMq3r+541qo0byhYU899BhPB7Cv9QqD7wIbR1B6OAc9kE=
+fYCA4AAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZ=
+WF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAs=
+ImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv=3D"o=
+rigin-trial" content=3D"A1S5fojrAunSDrFbD8OfGmFHdRFZymSM/1ss3G+NEttCLfHkXvl=
+cF6LGLH8Mo5PakLO1sCASXU1/gQf6XGuTBgwAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZX=
+RhZ3NlcnZpY2VzLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wd=
+XQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHki=
+OnRydWV9"><link href=3D"https://securepubads.g.doubleclick.net/pagead/manag=
+ed/dict/m202509020101/gpt" rel=3D"compression-dictionary"></head><body><div=
+ id=3D"uniccmp" data-nosnippet=3D""></div><div id=3D"__next"><div class=3D"=
+jsx-6db9eb81eddb18f9"><div class=3D"jsx-6db9eb81eddb18f9 main-container" st=
+yle=3D"display: none;"><div class=3D"jsx-6db9eb81eddb18f9 spinner"><div cla=
+ss=3D"jsx-6db9eb81eddb18f9 loader"><span class=3D"jsx-6db9eb81eddb18f9">{</=
+span><span class=3D"jsx-6db9eb81eddb18f9">}</span></div></div></div><div st=
+yle=3D"" class=3D"jsx-6db9eb81eddb18f9"><header class=3D" header-style"><di=
+v class=3D"header-content  header-content--maximized "><div class=3D"logo">=
+<a href=3D"https://www.programiz.com/" title=3D"Programiz " class=3D"pc-vie=
+w pc-display"><img alt=3D"Programiz Logo" loading=3D"lazy" width=3D"66" hei=
+ght=3D"22" decoding=3D"async" data-nimg=3D"1" style=3D"color:transparent" s=
+rc=3D"https://www.programiz.com/sql/online-compiler/_next/static/media/prog=
+ramiz-logo.284292fe.svg"></a><div class=3D"mobile-navbar-logo-wrapper mobil=
+e-view"><span class=3D"hamburger-wrapper"><svg width=3D"24" height=3D"24" v=
+iewBox=3D"0 0 24 24" fill=3D"none" xmlns=3D"http://www.w3.org/2000/svg"><pa=
+th class=3D"svg-view-stroke" d=3D"M3 12H21" stroke=3D"#25265E" stroke-opaci=
+ty=3D"0.87" stroke-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D"=
+round"></path><path class=3D"svg-view-stroke" d=3D"M3 6H21" stroke=3D"#2526=
+5E" stroke-opacity=3D"0.87" stroke-width=3D"2" stroke-linecap=3D"round" str=
+oke-linejoin=3D"round"></path><path class=3D"svg-view-stroke" d=3D"M3 18H21=
+" stroke=3D"#25265E" stroke-opacity=3D"0.87" stroke-width=3D"2" stroke-line=
+cap=3D"round" stroke-linejoin=3D"round"></path></svg></span><div style=3D"p=
+adding-left:10px;padding-top:8px"><a title=3D"Programiz " class=3D"mobile-v=
+iew " href=3D"https://www.programiz.com/"><img alt=3D"Programiz Logo" loadi=
+ng=3D"lazy" width=3D"52" height=3D"18" decoding=3D"async" data-nimg=3D"1" s=
+tyle=3D"color:transparent" src=3D"https://www.programiz.com/sql/online-comp=
+iler/_next/static/media/programiz-logo.c32846be.svg"></a><h1 class=3D"mobil=
+e-editor-name">Online SQL Editor</h1></div></div></div><h1 class=3D"editor-=
+name pc-view">Online SQL Editor</h1></div><div class=3D"compiler-header-ad"=
+><div id=3D"div-gpt-ad-Programizcom36786" class=3D"content-top-ad"></div><d=
+iv id=3D"00000001-95af9253-fdc2-4ce4-9faa-2e6e32d6a722" class=3D"_ap_apex_a=
+d" data-section=3D"00000001-95af9253-fdc2-4ce4-9faa-2e6e32d6a722" data-orig=
+-id=3D"17f52b4d-fafd-485d-8496-497905c10ba3" data-render-time=3D"1756873069=
+991" data-ap-network=3D"adpTags" data-timeout=3D"188" style=3D"text-align: =
+center; margin: 0px auto; width: 728px; height: 90px; overflow: hidden; dis=
+play: block;" data-refresh-time=3D"1756874347143"></div></div><div class=3D=
+"compiler-header-cta-wrapper"><a class=3D"compiler-header-cta" href=3D"http=
+s://programiz.pro/course/learn-sql-basics?utm_source=3Dcompiler-nav&amp;utm=
+_campaign=3Dprogramiz&amp;utm_medium=3Dreferral">Interactive SQL Course</a>=
+</div></header><div id=3D"EZDrawervcivt" class=3D"EZDrawer"><input type=3D"=
+checkbox" id=3D"EZDrawer__checkboxvcivt" class=3D"EZDrawer__checkbox"><nav =
+role=3D"navigation" id=3D"EZDrawer__containervcivt" style=3D"z-index:101;tr=
+ansition-duration:500ms;top:0;left:0;transform:translate3d(-100%, 0, 0);wid=
+th:250px;height:100vh;background-color:var(--output-header-color)" class=3D=
+"EZDrawer__container drawer"><div class=3D"container"><p class=3D"left-arro=
+w-closer mobile-view"><img alt=3D"Hamburger Icon" loading=3D"lazy" width=3D=
+"16" height=3D"16" decoding=3D"async" data-nimg=3D"1" style=3D"color:transp=
+arent" src=3D"https://www.programiz.com/sql/online-compiler/_next/static/me=
+dia/minimize-white-icon.dd8effc1.svg"></p><br class=3D"mobile-view"><div cl=
+ass=3D"table-info"><div class=3D"table-icon"><svg width=3D"24" height=3D"24=
+" viewBox=3D"0 0 24 18" fill=3D"none" xmlns=3D"http://www.w3.org/2000/svg">=
+<path class=3D"svg-view" fill-rule=3D"evenodd" clip-rule=3D"evenodd" d=3D"M=
+3 0C1.34315 0 0 1.34315 0 3V7V15C0 16.6569 1.34314 18 3 18H21C22.6569 18 24=
+ 16.6569 24 15V7V3C24 1.34315 22.6569 0 21 0H3ZM22 6V3C22 2.44771 21.5523 2=
+ 21 2H3C2.44772 2 2 2.44772 2 3V6H22ZM2 8H7L7 16H3C2.44772 16 2 15.5523 2 1=
+5V8ZM9 16V8H15V16H9ZM17 16H21C21.5523 16 22 15.5523 22 15V8H17V16Z" fill-op=
+acity=3D"0.67"></path></svg></div><div class=3D"table-info__content"><h3>Cu=
+stomers [-]</h3><ul class=3D"table-info__content-details"><li><div style=3D=
+"display: flex; flex-wrap: wrap; gap: 2px;">customer_id<span class=3D"table=
+-info__content-details--blue">[int]</span></div></li><li><div style=3D"disp=
+lay: flex; flex-wrap: wrap; gap: 2px;">first_name<span class=3D"table-info_=
+_content-details--blue">[varchar(100)]</span></div></li><li><div style=3D"d=
+isplay: flex; flex-wrap: wrap; gap: 2px;">last_name<span class=3D"table-inf=
+o__content-details--blue">[varchar(100)]</span></div></li><li><div style=3D=
+"display: flex; flex-wrap: wrap; gap: 2px;">age<span class=3D"table-info__c=
+ontent-details--blue">[int]</span></div></li><li><div style=3D"display: fle=
+x; flex-wrap: wrap; gap: 2px;">country<span class=3D"table-info__content-de=
+tails--blue">[varchar(100)]</span></div></li></ul></div></div><div class=3D=
+"table-info"><div class=3D"table-icon"><svg width=3D"24" height=3D"24" view=
+Box=3D"0 0 24 18" fill=3D"none" xmlns=3D"http://www.w3.org/2000/svg"><path =
+class=3D"svg-view" fill-rule=3D"evenodd" clip-rule=3D"evenodd" d=3D"M3 0C1.=
+34315 0 0 1.34315 0 3V7V15C0 16.6569 1.34314 18 3 18H21C22.6569 18 24 16.65=
+69 24 15V7V3C24 1.34315 22.6569 0 21 0H3ZM22 6V3C22 2.44771 21.5523 2 21 2H=
+3C2.44772 2 2 2.44772 2 3V6H22ZM2 8H7L7 16H3C2.44772 16 2 15.5523 2 15V8ZM9=
+ 16V8H15V16H9ZM17 16H21C21.5523 16 22 15.5523 22 15V8H17V16Z" fill-opacity=
+=3D"0.67"></path></svg></div><div class=3D"table-info__content"><h3>Emp [-]=
+</h3><ul class=3D"table-info__content-details"><li><div style=3D"display: f=
+lex; flex-wrap: wrap; gap: 2px;">Emp_id<span class=3D"table-info__content-d=
+etails--blue">[]</span></div></li><li><div style=3D"display: flex; flex-wra=
+p: wrap; gap: 2px;">Emp_name<span class=3D"table-info__content-details--blu=
+e">[varchar(20)]</span></div></li><li><div style=3D"display: flex; flex-wra=
+p: wrap; gap: 2px;">Emp_Salary<span class=3D"table-info__content-details--b=
+lue">[int]</span></div></li></ul></div></div><div class=3D"table-info"><div=
+ class=3D"table-icon"><svg width=3D"24" height=3D"24" viewBox=3D"0 0 24 18"=
+ fill=3D"none" xmlns=3D"http://www.w3.org/2000/svg"><path class=3D"svg-view=
+" fill-rule=3D"evenodd" clip-rule=3D"evenodd" d=3D"M3 0C1.34315 0 0 1.34315=
+ 0 3V7V15C0 16.6569 1.34314 18 3 18H21C22.6569 18 24 16.6569 24 15V7V3C24 1=
+.34315 22.6569 0 21 0H3ZM22 6V3C22 2.44771 21.5523 2 21 2H3C2.44772 2 2 2.4=
+4772 2 3V6H22ZM2 8H7L7 16H3C2.44772 16 2 15.5523 2 15V8ZM9 16V8H15V16H9ZM17=
+ 16H21C21.5523 16 22 15.5523 22 15V8H17V16Z" fill-opacity=3D"0.67"></path><=
+/svg></div><div class=3D"table-info__content"><h3>Orders [-]</h3><ul class=
+=3D"table-info__content-details"><li><div style=3D"display: flex; flex-wrap=
+: wrap; gap: 2px;">order_id<span class=3D"table-info__content-details--blue=
+">[integer]</span></div></li><li><div style=3D"display: flex; flex-wrap: wr=
+ap; gap: 2px;">item<span class=3D"table-info__content-details--blue">[varch=
+ar(100)]</span></div></li><li><div style=3D"display: flex; flex-wrap: wrap;=
+ gap: 2px;">amount<span class=3D"table-info__content-details--blue">[intege=
+r]</span></div></li><li><div style=3D"display: flex; flex-wrap: wrap; gap: =
+2px;">customer_id<span class=3D"table-info__content-details--blue">[integer=
+]</span></div></li></ul></div></div><div class=3D"last-table-info"><div cla=
+ss=3D"table-icon"><svg width=3D"24" height=3D"24" viewBox=3D"0 0 24 18" fil=
+l=3D"none" xmlns=3D"http://www.w3.org/2000/svg"><path class=3D"svg-view" fi=
+ll-rule=3D"evenodd" clip-rule=3D"evenodd" d=3D"M3 0C1.34315 0 0 1.34315 0 3=
+V7V15C0 16.6569 1.34314 18 3 18H21C22.6569 18 24 16.6569 24 15V7V3C24 1.343=
+15 22.6569 0 21 0H3ZM22 6V3C22 2.44771 21.5523 2 21 2H3C2.44772 2 2 2.44772=
+ 2 3V6H22ZM2 8H7L7 16H3C2.44772 16 2 15.5523 2 15V8ZM9 16V8H15V16H9ZM17 16H=
+21C21.5523 16 22 15.5523 22 15V8H17V16Z" fill-opacity=3D"0.67"></path></svg=
+></div><div class=3D"table-info__content"><h3>Shippings [-]</h3><ul class=
+=3D"table-info__content-details"><li><div style=3D"display: flex; flex-wrap=
+: wrap; gap: 2px;">shipping_id<span class=3D"table-info__content-details--b=
+lue">[integer]</span></div></li><li><div style=3D"display: flex; flex-wrap:=
+ wrap; gap: 2px;">status<span class=3D"table-info__content-details--blue">[=
+integer]</span></div></li><li><div style=3D"display: flex; flex-wrap: wrap;=
+ gap: 2px;">customer<span class=3D"table-info__content-details--blue">[inte=
+ger]</span></div></li></ul></div></div><button style=3D"display:none" class=
+=3D"table-info__button">+ Import SQL</button></div></nav><label for=3D"EZDr=
+awer__checkboxvcivt" id=3D"EZDrawer__overlayvcivt" class=3D"EZDrawer__overl=
+ay" style=3D"background-color:#000;opacity:0.4;z-index:100"></label></div><=
+div class=3D"jsx-6db9eb81eddb18f9 sql-content"><div class=3D"jsx-6db9eb81ed=
+db18f9 table-info__wrapper pc-view"><div class=3D"container"><p class=3D"le=
+ft-arrow-closer mobile-view"><img alt=3D"Hamburger Icon" loading=3D"lazy" w=
+idth=3D"16" height=3D"16" decoding=3D"async" data-nimg=3D"1" style=3D"color=
+:transparent" src=3D"https://www.programiz.com/sql/online-compiler/_next/st=
+atic/media/minimize-white-icon.dd8effc1.svg"></p><br class=3D"mobile-view">=
+<div class=3D"table-info"><div class=3D"table-icon"><svg width=3D"24" heigh=
+t=3D"24" viewBox=3D"0 0 24 18" fill=3D"none" xmlns=3D"http://www.w3.org/200=
+0/svg"><path class=3D"svg-view" fill-rule=3D"evenodd" clip-rule=3D"evenodd"=
+ d=3D"M3 0C1.34315 0 0 1.34315 0 3V7V15C0 16.6569 1.34314 18 3 18H21C22.656=
+9 18 24 16.6569 24 15V7V3C24 1.34315 22.6569 0 21 0H3ZM22 6V3C22 2.44771 21=
+.5523 2 21 2H3C2.44772 2 2 2.44772 2 3V6H22ZM2 8H7L7 16H3C2.44772 16 2 15.5=
+523 2 15V8ZM9 16V8H15V16H9ZM17 16H21C21.5523 16 22 15.5523 22 15V8H17V16Z" =
+fill-opacity=3D"0.67"></path></svg></div><div class=3D"table-info__content"=
+><h3>Customers [-]</h3><ul class=3D"table-info__content-details"><li><div s=
+tyle=3D"display: flex; flex-wrap: wrap; gap: 2px;">customer_id<span class=
+=3D"table-info__content-details--blue">[int]</span></div></li><li><div styl=
+e=3D"display: flex; flex-wrap: wrap; gap: 2px;">first_name<span class=3D"ta=
+ble-info__content-details--blue">[varchar(100)]</span></div></li><li><div s=
+tyle=3D"display: flex; flex-wrap: wrap; gap: 2px;">last_name<span class=3D"=
+table-info__content-details--blue">[varchar(100)]</span></div></li><li><div=
+ style=3D"display: flex; flex-wrap: wrap; gap: 2px;">age<span class=3D"tabl=
+e-info__content-details--blue">[int]</span></div></li><li><div style=3D"dis=
+play: flex; flex-wrap: wrap; gap: 2px;">country<span class=3D"table-info__c=
+ontent-details--blue">[varchar(100)]</span></div></li></ul></div></div><div=
+ class=3D"table-info"><div class=3D"table-icon"><svg width=3D"24" height=3D=
+"24" viewBox=3D"0 0 24 18" fill=3D"none" xmlns=3D"http://www.w3.org/2000/sv=
+g"><path class=3D"svg-view" fill-rule=3D"evenodd" clip-rule=3D"evenodd" d=
+=3D"M3 0C1.34315 0 0 1.34315 0 3V7V15C0 16.6569 1.34314 18 3 18H21C22.6569 =
+18 24 16.6569 24 15V7V3C24 1.34315 22.6569 0 21 0H3ZM22 6V3C22 2.44771 21.5=
+523 2 21 2H3C2.44772 2 2 2.44772 2 3V6H22ZM2 8H7L7 16H3C2.44772 16 2 15.552=
+3 2 15V8ZM9 16V8H15V16H9ZM17 16H21C21.5523 16 22 15.5523 22 15V8H17V16Z" fi=
+ll-opacity=3D"0.67"></path></svg></div><div class=3D"table-info__content"><=
+h3>Emp [-]</h3><ul class=3D"table-info__content-details"><li><div style=3D"=
+display: flex; flex-wrap: wrap; gap: 2px;">Emp_id<span class=3D"table-info_=
+_content-details--blue">[]</span></div></li><li><div style=3D"display: flex=
+; flex-wrap: wrap; gap: 2px;">Emp_name<span class=3D"table-info__content-de=
+tails--blue">[varchar(20)]</span></div></li><li><div style=3D"display: flex=
+; flex-wrap: wrap; gap: 2px;">Emp_Salary<span class=3D"table-info__content-=
+details--blue">[int]</span></div></li></ul></div></div><div class=3D"table-=
+info"><div class=3D"table-icon"><svg width=3D"24" height=3D"24" viewBox=3D"=
+0 0 24 18" fill=3D"none" xmlns=3D"http://www.w3.org/2000/svg"><path class=
+=3D"svg-view" fill-rule=3D"evenodd" clip-rule=3D"evenodd" d=3D"M3 0C1.34315=
+ 0 0 1.34315 0 3V7V15C0 16.6569 1.34314 18 3 18H21C22.6569 18 24 16.6569 24=
+ 15V7V3C24 1.34315 22.6569 0 21 0H3ZM22 6V3C22 2.44771 21.5523 2 21 2H3C2.4=
+4772 2 2 2.44772 2 3V6H22ZM2 8H7L7 16H3C2.44772 16 2 15.5523 2 15V8ZM9 16V8=
+H15V16H9ZM17 16H21C21.5523 16 22 15.5523 22 15V8H17V16Z" fill-opacity=3D"0.=
+67"></path></svg></div><div class=3D"table-info__content"><h3>Orders [-]</h=
+3><ul class=3D"table-info__content-details"><li><div style=3D"display: flex=
+; flex-wrap: wrap; gap: 2px;">order_id<span class=3D"table-info__content-de=
+tails--blue">[integer]</span></div></li><li><div style=3D"display: flex; fl=
+ex-wrap: wrap; gap: 2px;">item<span class=3D"table-info__content-details--b=
+lue">[varchar(100)]</span></div></li><li><div style=3D"display: flex; flex-=
+wrap: wrap; gap: 2px;">amount<span class=3D"table-info__content-details--bl=
+ue">[integer]</span></div></li><li><div style=3D"display: flex; flex-wrap: =
+wrap; gap: 2px;">customer_id<span class=3D"table-info__content-details--blu=
+e">[integer]</span></div></li></ul></div></div><div class=3D"last-table-inf=
+o"><div class=3D"table-icon"><svg width=3D"24" height=3D"24" viewBox=3D"0 0=
+ 24 18" fill=3D"none" xmlns=3D"http://www.w3.org/2000/svg"><path class=3D"s=
+vg-view" fill-rule=3D"evenodd" clip-rule=3D"evenodd" d=3D"M3 0C1.34315 0 0 =
+1.34315 0 3V7V15C0 16.6569 1.34314 18 3 18H21C22.6569 18 24 16.6569 24 15V7=
+V3C24 1.34315 22.6569 0 21 0H3ZM22 6V3C22 2.44771 21.5523 2 21 2H3C2.44772 =
+2 2 2.44772 2 3V6H22ZM2 8H7L7 16H3C2.44772 16 2 15.5523 2 15V8ZM9 16V8H15V1=
+6H9ZM17 16H21C21.5523 16 22 15.5523 22 15V8H17V16Z" fill-opacity=3D"0.67"><=
+/path></svg></div><div class=3D"table-info__content"><h3>Shippings [-]</h3>=
+<ul class=3D"table-info__content-details"><li><div style=3D"display: flex; =
+flex-wrap: wrap; gap: 2px;">shipping_id<span class=3D"table-info__content-d=
+etails--blue">[integer]</span></div></li><li><div style=3D"display: flex; f=
+lex-wrap: wrap; gap: 2px;">status<span class=3D"table-info__content-details=
+--blue">[integer]</span></div></li><li><div style=3D"display: flex; flex-wr=
+ap: wrap; gap: 2px;">customer<span class=3D"table-info__content-details--bl=
+ue">[integer]</span></div></li></ul></div></div><button style=3D"display:no=
+ne" class=3D"table-info__button">+ Import SQL</button></div></div><div clas=
+s=3D"jsx-6db9eb81eddb18f9 sql-section"><div class=3D"sql-editor__area"><div=
+ class=3D"editor-topbar"><a class=3D"shrink-btn shrink-btn--left pc-view" t=
+itle=3D"shrink button"><svg width=3D"16" height=3D"16" viewBox=3D"0 0 16 16=
+" fill=3D"none" xmlns=3D"http://www.w3.org/2000/svg"><path class=3D"svg-vie=
+w-stroke" d=3D"M6 12L10 8L6 4" stroke=3D"#25265E" stroke-opacity=3D"0.87" s=
+troke-width=3D"1.33333" stroke-linecap=3D"round" stroke-linejoin=3D"round">=
+</path></svg></a><div class=3D"input-tab"><h2>Input</h2></div><div class=3D=
+"editor-btn__wrapper header-bar"><ul class=3D"editor-btn-list"><li class=3D=
+"editor-btn-list__item pc-view"><button class=3D"editor-btn pc-view"><svg x=
+mlns=3D"http://www.w3.org/2000/svg" fill=3D"rgba(37, 38, 94, 0.7)" viewBox=
+=3D"0 0 18 18" width=3D"18" height=3D"18" class=3D"toggle-expanded-mode-mob=
+ile-icon expand svg replaced-svg pc-view"><path class=3D"svg-view" d=3D"M5.=
+038 2.22a.889.889 0 000-1.778v1.777zM.445 5.033a.889.889 0 101.778 0H.445zm=
+13.334 0a.889.889 0 001.777 0H13.78zM10.964.44a.889.889 0 000 1.778V.441zm0=
+ 13.334a.889.889 0 000 1.778v-1.778zm4.592-2.815a.889.889 0 00-1.777 0h1.77=
+7zm-13.333 0a.889.889 0 00-1.778 0h1.778zm2.815 4.593a.889.889 0 000-1.778v=
+1.778zm0-15.111H2.815v1.777h2.223V.442zm-2.223 0a2.37 2.37 0 00-2.37 2.37h1=
+.778c0-.327.265-.593.592-.593V.442zm-2.37 2.37v2.222h1.778V2.812H.445zm15.1=
+11 2.222V2.812H13.78v2.222h1.777zm0-2.222a2.37 2.37 0 00-2.37-2.37v1.777c.3=
+27 0 .593.265.593.593h1.777zm-2.37-2.37h-2.222v1.777h2.222V.441zm-2.222 15.=
+11h2.222v-1.777h-2.222v1.778zm2.222 0a2.37 2.37 0 002.37-2.37H13.78a.593.59=
+3 0 01-.593.593v1.778zm2.37-2.37V10.96H13.78v2.222h1.777zM.446 10.96v2.222h=
+1.777V10.96H.445zm0 2.222a2.37 2.37 0 002.37 2.37v-1.777a.593.593 0 01-.593=
+-.593H.445zm2.37 2.37h2.222v-1.777H2.816v1.778z" fill-opacity=3D".87"></pat=
+h></svg></button></li><li class=3D"editor-btn-list__item"><button class=3D"=
+editor-btn"><svg width=3D"18" height=3D"18" viewBox=3D"0 0 18 18" fill=3D"n=
+one" xmlns=3D"http://www.w3.org/2000/svg"><path class=3D"svg-view-stroke" f=
+ill-rule=3D"evenodd" clip-rule=3D"evenodd" d=3D"M15.6669 9.5834C15.3427 13.=
+0914 12.345 15.7416 8.82376 15.6334C5.30247 15.5252 2.47318 12.696 2.36498 =
+9.17467C2.25679 5.65338 4.90703 2.65573 8.41503 2.33154C6.88938 4.39558 7.1=
+0337 7.26521 8.9183 9.08013C10.7332 10.8951 13.6028 11.1091 15.6669 9.5834Z=
+" stroke-opacity=3D"0.87" stroke-width=3D"1.77778" stroke-linecap=3D"round"=
+ stroke-linejoin=3D"round"></path></svg></button></li><li class=3D"editor-b=
+tn-list__item "><button class=3D"editor-btn"><svg width=3D"18" height=3D"18=
+" viewBox=3D"0 0 18 18" fill=3D"none" xmlns=3D"http://www.w3.org/2000/svg">=
+<path class=3D" svg-view-stroke" fill-rule=3D"evenodd" clip-rule=3D"evenodd=
+" d=3D"M8.88889 10.3704C9.70709 10.3704 10.3704 9.70715 10.3704 8.88895C10.=
+3704 8.07075 9.70709 7.40747 8.88889 7.40747C8.07069 7.40747 7.40741 8.0707=
+5 7.40741 8.88895C7.40741 9.70715 8.07069 10.3704 8.88889 10.3704Z" stroke-=
+opacity=3D"0.87" stroke-width=3D"1.77778" stroke-linecap=3D"round" stroke-l=
+inejoin=3D"round"></path><path class=3D" svg-view-stroke" fill-rule=3D"even=
+odd" clip-rule=3D"evenodd" d=3D"M8.88889 4.44441C9.70709 4.44441 10.3704 3.=
+78113 10.3704 2.96293C10.3704 2.14473 9.70709 1.48145 8.88889 1.48145C8.070=
+69 1.48145 7.40741 2.14473 7.40741 2.96293C7.40741 3.78113 8.07069 4.44441 =
+8.88889 4.44441Z" stroke-opacity=3D"0.87" stroke-width=3D"1.77778" stroke-l=
+inecap=3D"round" stroke-linejoin=3D"round"></path><path class=3D" svg-view-=
+stroke" fill-rule=3D"evenodd" clip-rule=3D"evenodd" d=3D"M8.88889 16.2963C9=
+.70709 16.2963 10.3704 15.6331 10.3704 14.8149C10.3704 13.9967 9.70709 13.3=
+334 8.88889 13.3334C8.07069 13.3334 7.40741 13.9967 7.40741 14.8149C7.40741=
+ 15.6331 8.07069 16.2963 8.88889 16.2963Z" stroke-opacity=3D"0.87" stroke-w=
+idth=3D"1.77778" stroke-linecap=3D"round" stroke-linejoin=3D"round"></path>=
+</svg></button></li></ul><button class=3D"cta-btn" style=3D"">Run SQL</butt=
+on><a class=3D"shrink-btn shrink-btn--right pc-view" title=3D"shrink button=
+"><svg width=3D"16" height=3D"16" viewBox=3D"0 0 16 16" fill=3D"none" xmlns=
+=3D"http://www.w3.org/2000/svg"><path class=3D"svg-view-stroke" d=3D"M6 12L=
+10 8L6 4" stroke=3D"#25265E" stroke-opacity=3D"0.87" stroke-width=3D"1.3333=
+3" stroke-linecap=3D"round" stroke-linejoin=3D"round"></path></svg></a></di=
+v></div><div class=3D"sql-editor-input__area"><div class=3D"react-codemirro=
+r2 textbox-area"><div class=3D"CodeMirror cm-s-default CodeMirror-wrap Code=
+Mirror-focused" translate=3D"no"><div style=3D"overflow: hidden; position: =
+relative; width: 3px; height: 0px; top: 224px; left: 29.7px;"><textarea aut=
+ocorrect=3D"off" autocapitalize=3D"off" spellcheck=3D"false" tabindex=3D"0"=
+ style=3D"position: absolute; bottom: -1em; padding: 0px; width: 1000px; he=
+ight: 1em; min-height: 1em; outline: none;"></textarea></div><div class=3D"=
+CodeMirror-vscrollbar" tabindex=3D"-1" cm-not-content=3D"true"><div style=
+=3D"min-width: 1px; height: 0px;"></div></div><div class=3D"CodeMirror-hscr=
+ollbar" tabindex=3D"-1" cm-not-content=3D"true"><div style=3D"height: 100%;=
+ min-height: 1px; width: 0px;"></div></div><div class=3D"CodeMirror-scrollb=
+ar-filler" cm-not-content=3D"true"></div><div class=3D"CodeMirror-gutter-fi=
+ller" cm-not-content=3D"true"></div><div class=3D"CodeMirror-scroll" tabind=
+ex=3D"-1" draggable=3D"false"><div class=3D"CodeMirror-sizer" style=3D"marg=
+in-left: 0px; margin-bottom: -15px; border-right-width: 35px; min-height: 2=
+68px; padding-right: 0px; padding-bottom: 0px;"><div style=3D"position: rel=
+ative; top: 0px;"><div class=3D"CodeMirror-lines" role=3D"presentation"><di=
+v role=3D"presentation" style=3D"position: relative; outline: none;"><div c=
+lass=3D"CodeMirror-measure"><pre class=3D"CodeMirror-line-like">x</pre></di=
+v><div class=3D"CodeMirror-measure"></div><div style=3D"position: relative;=
+ z-index: 1;"></div><div class=3D"CodeMirror-cursors" style=3D""><div class=
+=3D"CodeMirror-cursor" style=3D"left: 11.7px; top: 221.6px; height: 16px;">=
+&nbsp;</div></div><div class=3D"CodeMirror-code" role=3D"presentation" styl=
+e=3D"text-rendering: auto;"><pre class=3D" CodeMirror-line " role=3D"presen=
+tation"><span role=3D"presentation" style=3D"padding-right: 0.1px;"><span c=
+m-text=3D"">=E2=80=8B</span></span></pre><pre class=3D" CodeMirror-line " r=
+ole=3D"presentation"><span role=3D"presentation" style=3D"padding-right: 0.=
+1px;"> &nbsp;<span class=3D"cm-keyword">Create</span> <span class=3D"cm-key=
+word">table</span> Emp<span class=3D"cm-bracket">(</span>Emp_id Primary key=
+<span class=3D"cm-punctuation">,</span>Emp_name <span class=3D"cm-type">Var=
+char</span><span class=3D"cm-bracket">(</span><span class=3D"cm-number">20<=
+/span><span class=3D"cm-bracket">)</span><span class=3D"cm-punctuation">,</=
+span>Emp_Salary <span class=3D"cm-type">int</span><span class=3D"cm-bracket=
+">)</span><span class=3D"cm-punctuation">;</span></span></pre><pre class=3D=
+" CodeMirror-line " role=3D"presentation"><span role=3D"presentation" style=
+=3D"padding-right: 0.1px;"> &nbsp;<span class=3D"cm-keyword">desc</span> Em=
+p<span class=3D"cm-punctuation">;</span></span></pre><pre class=3D" CodeMir=
+ror-line " role=3D"presentation"><span role=3D"presentation" style=3D"paddi=
+ng-right: 0.1px;"> &nbsp;<span class=3D"cm-keyword">insert</span> <span cla=
+ss=3D"cm-keyword">into</span> Emp <span class=3D"cm-keyword">Values</span><=
+span class=3D"cm-bracket">(</span><span class=3D"cm-number">1</span><span c=
+lass=3D"cm-punctuation">,</span><span class=3D"cm-string">'Vishal'</span><s=
+pan class=3D"cm-punctuation">,</span><span class=3D"cm-number">40000</span>=
+<span class=3D"cm-bracket">)</span><span class=3D"cm-punctuation">;</span><=
+/span></pre><pre class=3D" CodeMirror-line " role=3D"presentation"><span ro=
+le=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp;<span class=3D"c=
+m-keyword">insert</span> <span class=3D"cm-keyword">into</span> Emp <span c=
+lass=3D"cm-keyword">Values</span><span class=3D"cm-bracket">(</span><span c=
+lass=3D"cm-number">2</span><span class=3D"cm-punctuation">,</span><span cla=
+ss=3D"cm-string">'Vishal'</span><span class=3D"cm-punctuation">,</span><spa=
+n class=3D"cm-number">40000</span><span class=3D"cm-bracket">)</span><span =
+class=3D"cm-punctuation">;</span></span></pre><pre class=3D" CodeMirror-lin=
+e " role=3D"presentation"><span role=3D"presentation" style=3D"padding-righ=
+t: 0.1px;"> &nbsp;<span class=3D"cm-keyword">insert</span> <span class=3D"c=
+m-keyword">into</span> Emp <span class=3D"cm-keyword">Values</span><span cl=
+ass=3D"cm-bracket">(</span><span class=3D"cm-number">3</span><span class=3D=
+"cm-punctuation">,</span><span class=3D"cm-string">'Vishal'</span><span cla=
+ss=3D"cm-punctuation">,</span><span class=3D"cm-number">40000</span><span c=
+lass=3D"cm-bracket">)</span><span class=3D"cm-punctuation">;</span></span><=
+/pre><pre class=3D" CodeMirror-line " role=3D"presentation"><span role=3D"p=
+resentation" style=3D"padding-right: 0.1px;"> &nbsp;<span class=3D"cm-keywo=
+rd">insert</span> <span class=3D"cm-keyword">into</span> Emp <span class=3D=
+"cm-keyword">Values</span><span class=3D"cm-bracket">(</span><span class=3D=
+"cm-number">4</span><span class=3D"cm-punctuation">,</span><span class=3D"c=
+m-string">'Vishal'</span><span class=3D"cm-punctuation">,</span><span class=
+=3D"cm-number">40000</span><span class=3D"cm-bracket">)</span><span class=
+=3D"cm-punctuation">;</span></span></pre><pre class=3D" CodeMirror-line " r=
+ole=3D"presentation"><span role=3D"presentation" style=3D"padding-right: 0.=
+1px;"> &nbsp;<span class=3D"cm-keyword">insert</span> <span class=3D"cm-key=
+word">into</span> Emp <span class=3D"cm-keyword">Values</span><span class=
+=3D"cm-bracket">(</span><span class=3D"cm-number">5</span><span class=3D"cm=
+-punctuation">,</span><span class=3D"cm-string">'Vishal'</span><span class=
+=3D"cm-punctuation">,</span><span class=3D"cm-number">40000</span><span cla=
+ss=3D"cm-bracket">)</span><span class=3D"cm-punctuation">;</span></span></p=
+re><pre class=3D" CodeMirror-line " role=3D"presentation"><span role=3D"pre=
+sentation" style=3D"padding-right: 0.1px;"> &nbsp;</span></pre><pre class=
+=3D" CodeMirror-line " role=3D"presentation"><span role=3D"presentation" st=
+yle=3D"padding-right: 0.1px;"> <span class=3D"cm-keyword">select</span> <sp=
+an class=3D"cm-operator">*</span> <span class=3D"cm-keyword">from</span> em=
+p <span class=3D"cm-keyword">where</span> emp_id<span class=3D"cm-operator"=
+>=3D</span><span class=3D"cm-number">4</span><span class=3D"cm-punctuation"=
+>;</span></span></pre><pre class=3D" CodeMirror-line " role=3D"presentation=
+"><span role=3D"presentation" style=3D"padding-right: 0.1px;"> <span class=
+=3D"cm-keyword">select</span> emp_name <span class=3D"cm-keyword">from</spa=
+n> Emp<span class=3D"cm-punctuation">;</span></span></pre><pre class=3D" Co=
+deMirror-line " role=3D"presentation"><span role=3D"presentation" style=3D"=
+padding-right: 0.1px;"> </span></pre><pre class=3D" CodeMirror-line " role=
+=3D"presentation"><span role=3D"presentation" style=3D"padding-right: 0.1px=
+;"><span cm-text=3D"">=E2=80=8B</span></span></pre></div></div></div></div>=
+</div><div style=3D"position: absolute; height: 35px; width: 1px; border-bo=
+ttom: 0px solid transparent; top: 268px;"></div><div class=3D"CodeMirror-gu=
+tters" style=3D"display: none; height: 303px;"></div></div></div></div></di=
+v></div><div class=3D"jsx-6db9eb81eddb18f9 output-wrapper pc-view"><h2 clas=
+s=3D"jsx-6db9eb81eddb18f9 section-table-title">Output</h2><div class=3D"jsx=
+-6db9eb81eddb18f9 output-area"><div class=3D"output-area__table"><table cla=
+ss=3D"output-table__table"><thead><tr><th>Emp_name</th></tr></thead><tbody>=
+<tr><td>Vishal</td></tr><tr><td>Vishal</td></tr><tr><td>Vishal</td></tr><tr=
+><td>Vishal</td></tr><tr><td>Vishal</td></tr></tbody></table></div><p class=
+=3D"jsx-6db9eb81eddb18f9 success-message"></p></div></div><div class=3D"jsx=
+-6db9eb81eddb18f9 output__wrapper mobile-view"><div class=3D"jsx-6db9eb81ed=
+db18f9 output-header__container"><div class=3D"jsx-6db9eb81eddb18f9 output-=
+header__list"><span title=3D"Output" class=3D"jsx-6db9eb81eddb18f9  output-=
+header output-header__active">Output</span><span title=3D"Available Tables"=
+ class=3D"jsx-6db9eb81eddb18f9  output-header false">Available Tables</span=
+></div></div><div class=3D"output-table"><div class=3D"output-area"><div cl=
+ass=3D"output-area__table"><div class=3D"output-area__table"><table class=
+=3D"output-table__table"><thead><tr><th>Emp_name</th></tr></thead><tbody><t=
+r><td>Vishal</td></tr><tr><td>Vishal</td></tr><tr><td>Vishal</td></tr><tr><=
+td>Vishal</td></tr><tr><td>Vishal</td></tr></tbody></table></div></div></di=
+v></div></div></div><div class=3D"jsx-6db9eb81eddb18f9 available-table__wra=
+pper pc-view"><h2 class=3D"jsx-6db9eb81eddb18f9 section-table-title header-=
+bar">Available Tables</h2><div class=3D"available-tables"><div class=3D"tab=
+le-area"><h3 class=3D"table-name">Customers</h3><div class=3D"table-data"><=
+table class=3D"output-table__table"><thead><tr><th>customer_id</th><th>firs=
+t_name</th><th>last_name</th><th>age</th><th>country</th></tr></thead><tbod=
+y><tr><td>1</td><td>John</td><td>Doe</td><td>31</td><td>USA</td></tr><tr><t=
+d>2</td><td>Robert</td><td>Luna</td><td>22</td><td>USA</td></tr><tr><td>3</=
+td><td>David</td><td>Robinson</td><td>22</td><td>UK</td></tr><tr><td>4</td>=
+<td>John</td><td>Reinhardt</td><td>25</td><td>UK</td></tr><tr><td>5</td><td=
+>Betty</td><td>Doe</td><td>28</td><td>UAE</td></tr></tbody></table></div></=
+div><div class=3D"table-area"><h3 class=3D"table-name">Emp</h3><div class=
+=3D"table-data"><table class=3D"output-table__table"><thead><tr><th>Emp_id<=
+/th><th>Emp_name</th><th>Emp_Salary</th></tr></thead><tbody><tr><td>1</td><=
+td>Vishal</td><td>40000</td></tr><tr><td>2</td><td>Vishal</td><td>40000</td=
+></tr><tr><td>3</td><td>Vishal</td><td>40000</td></tr><tr><td>4</td><td>Vis=
+hal</td><td>40000</td></tr><tr><td>5</td><td>Vishal</td><td>40000</td></tr>=
+</tbody></table></div></div><div class=3D"table-area"><h3 class=3D"table-na=
+me">Orders</h3><div class=3D"table-data"><table class=3D"output-table__tabl=
+e"><thead><tr><th>order_id</th><th>item</th><th>amount</th><th>customer_id<=
+/th></tr></thead><tbody><tr><td>1</td><td>Keyboard</td><td>400</td><td>4</t=
+d></tr><tr><td>2</td><td>Mouse</td><td>300</td><td>4</td></tr><tr><td>3</td=
+><td>Monitor</td><td>12000</td><td>3</td></tr><tr><td>4</td><td>Keyboard</t=
+d><td>400</td><td>1</td></tr><tr><td>5</td><td>Mousepad</td><td>250</td><td=
+>2</td></tr></tbody></table></div></div><div class=3D"table-area"><h3 class=
+=3D"table-name">Shippings</h3><div class=3D"table-data"><table class=3D"out=
+put-table__table"><thead><tr><th>shipping_id</th><th>status</th><th>custome=
+r</th></tr></thead><tbody><tr><td>1</td><td>Pending</td><td>2</td></tr><tr>=
+<td>2</td><td>Pending</td><td>4</td></tr><tr><td>3</td><td>Delivered</td><t=
+d>3</td></tr><tr><td>4</td><td>Pending</td><td>5</td></tr><tr><td>5</td><td=
+>Delivered</td><td>1</td></tr></tbody></table></div></div></div></div></div=
+></div></div></div>
+<iframe name=3D"__tcfapiLocator" style=3D"display: none;"></iframe><iframe =
+name=3D"__uspapiLocator" style=3D"display: none;"></iframe><iframe name=3D"=
+__gppLocator" style=3D"display: none;"></iframe><next-route-announcer><p ar=
+ia-live=3D"assertive" id=3D"__next-route-announcer__" role=3D"alert" style=
+=3D"border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px;=
+ overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; =
+white-space: nowrap; overflow-wrap: normal;">Online SQL Editor</p></next-ro=
+ute-announcer><iframe style=3D"width: 0px; height: 0px; display: none; posi=
+tion: fixed; left: -999px; top: -999px;"></iframe><iframe name=3D"cnftComm"=
+ style=3D"width: 0px; height: 0px; display: none; position: fixed; left: -9=
+99px; top: -999px;"></iframe><div id=3D"confiant_tag_holder" style=3D"displ=
+ay:none"></div><iframe src=3D"cid:frame-C172367C966549AEBE67022179A6DA6D@mh=
+tml.blink" width=3D"0" height=3D"0" frameborder=3D"0" sandbox=3D"allow-scri=
+pts allow-same-origin" aria-hidden=3D"true" title=3D"Criteo GUM iframe" sty=
+le=3D"border-width: 0px; margin: 0px; display: none;"></iframe><iframe src=
+=3D"cid:frame-267085ED2FDACEEDB03AE49CEF3129A0@mhtml.blink" style=3D"displa=
+y: none;"></iframe><iframe src=3D"cid:frame-74F8A27C3940251491955546A22A92F=
+2@mhtml.blink" width=3D"0" height=3D"0" frameborder=3D"0" title=3D"Criteo G=
+UM iframe" style=3D"border-width: 0px; margin: 0px; display: none;"></ifram=
+e><iframe src=3D"cid:frame-4CAA82B519691686ED8E7169B24FA64A@mhtml.blink" wi=
+dth=3D"0" height=3D"0" style=3D"display: none;"></iframe></body><iframe nam=
+e=3D"goog_topics_frame" src=3D"cid:frame-1089F150E5F0DDFB64FF75C13F6F2A89@m=
+html.blink" style=3D"display: none;"></iframe><iframe sandbox=3D"allow-scri=
+pts allow-same-origin" id=3D"34cdb3ff044e093" frameborder=3D"0" allowtransp=
+arency=3D"true" marginheight=3D"0" marginwidth=3D"0" width=3D"0" hspace=3D"=
+0" vspace=3D"0" height=3D"0" style=3D"height:0px;width:0px;display:none;" s=
+crolling=3D"no" src=3D"cid:frame-7E189C7107D50B8C5A9C812BE5B94B1F@mhtml.bli=
+nk">
+    </iframe><iframe sandbox=3D"allow-scripts allow-same-origin" id=3D"3589=
+9c6e5cb20c38" frameborder=3D"0" allowtransparency=3D"true" marginheight=3D"=
+0" marginwidth=3D"0" width=3D"0" hspace=3D"0" vspace=3D"0" height=3D"0" sty=
+le=3D"height:0px;width:0px;display:none;" scrolling=3D"no" src=3D"cid:frame=
+-F42FCF6651B5A106F7593C5B7B2D471A@mhtml.blink">
+    </iframe><iframe sandbox=3D"allow-scripts allow-same-origin" id=3D"36fd=
+4e6772c3a838" frameborder=3D"0" allowtransparency=3D"true" marginheight=3D"=
+0" marginwidth=3D"0" width=3D"0" hspace=3D"0" vspace=3D"0" height=3D"0" sty=
+le=3D"height:0px;width:0px;display:none;" scrolling=3D"no" src=3D"cid:frame=
+-7A44CD0F00EF6438479DBF5D6CC06799@mhtml.blink">
+    </iframe><iframe sandbox=3D"allow-scripts allow-same-origin" id=3D"37b9=
+93739a8281c" frameborder=3D"0" allowtransparency=3D"true" marginheight=3D"0=
+" marginwidth=3D"0" width=3D"0" hspace=3D"0" vspace=3D"0" height=3D"0" styl=
+e=3D"height:0px;width:0px;display:none;" scrolling=3D"no" src=3D"cid:frame-=
+962F4F4BF537A603AF7F35FB21ECC053@mhtml.blink">
+    </iframe><iframe sandbox=3D"allow-scripts allow-same-origin" id=3D"3840=
+6266097ea14" frameborder=3D"0" allowtransparency=3D"true" marginheight=3D"0=
+" marginwidth=3D"0" width=3D"0" hspace=3D"0" vspace=3D"0" height=3D"0" styl=
+e=3D"height:0px;width:0px;display:none;" scrolling=3D"no" src=3D"cid:frame-=
+E7F75FC3A422554D13FF1E62ECD10730@mhtml.blink">
+    </iframe><iframe sandbox=3D"allow-scripts allow-same-origin" id=3D"396f=
+72ab2d0784a8" frameborder=3D"0" allowtransparency=3D"true" marginheight=3D"=
+0" marginwidth=3D"0" width=3D"0" hspace=3D"0" vspace=3D"0" height=3D"0" sty=
+le=3D"height:0px;width:0px;display:none;" scrolling=3D"no" src=3D"cid:frame=
+-1B05DCB4B1FA5B02F17032EAB6E90F6B@mhtml.blink">
+    </iframe><iframe sandbox=3D"allow-scripts allow-same-origin" id=3D"4044=
+f5b0d7cad4c" frameborder=3D"0" allowtransparency=3D"true" marginheight=3D"0=
+" marginwidth=3D"0" width=3D"0" hspace=3D"0" vspace=3D"0" height=3D"0" styl=
+e=3D"height:0px;width:0px;display:none;" scrolling=3D"no" src=3D"cid:frame-=
+78C67583B3724D16954CA7A16CBBE0F7@mhtml.blink">
+    </iframe><iframe sandbox=3D"allow-scripts allow-same-origin" id=3D"4127=
+0fda1911a86" frameborder=3D"0" allowtransparency=3D"true" marginheight=3D"0=
+" marginwidth=3D"0" width=3D"0" hspace=3D"0" vspace=3D"0" height=3D"0" styl=
+e=3D"height:0px;width:0px;display:none;" scrolling=3D"no" src=3D"cid:frame-=
+ED2C35727E899ADAE770CE05C27D0B11@mhtml.blink">
+    </iframe></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.programiz.com/sql/online-compiler/_next/static/media/programiz-logo.284292fe.svg
+
+ <svg
+              width=3D"66"
+              height=3D"22"
+              viewBox=3D"0 0 67 23"
+              fill=3D"none"
+              xmlns=3D"http://www.w3.org/2000/svg"
+            >
+              <path
+                d=3D"M1.22302 9.23247C1.22302 9.06545 1.31189 8.91104 1.456=
+3 8.82713L4.5211 7.04641C4.67737 6.95561 4.87326 7.06835 4.87326 7.24908V20=
+.1449C4.87326 20.2345 4.80062 20.3071 4.71102 20.3071H1.38526C1.29566 20.30=
+71 1.22302 20.2345 1.22302 20.1449V9.23247Z"
+                fill=3D"url(#paint0_linear)"
+              />
+              <path
+                d=3D"M1.22303 8.70173C1.22303 8.6438 1.25391 8.59027 1.3040=
+7 8.56128L4.62984 6.63876C4.73799 6.57624 4.87326 6.65429 4.87326 6.77922L4=
+.87326 13.412C4.87326 13.5464 4.76431 13.6553 4.62991 13.6553H1.46637C1.331=
+98 13.6553 1.22303 13.5464 1.22303 13.412V8.70173Z"
+                fill=3D"url(#paint1_linear)"
+              />
+              <path
+                d=3D"M10.4459 6.44203L1.54883 11.5505C1.34729 11.6662 1.223=
+02 11.8809 1.22302 12.1133V15.9062L10.8505 10.3477C11.0513 10.2318 11.175 1=
+0.0176 11.175 9.78571V6.86411C11.175 6.48996 10.7704 6.25573 10.4459 6.4420=
+3Z"
+                fill=3D"url(#paint2_linear)"
+              />
+              <path
+                fill-rule=3D"evenodd"
+                clip-rule=3D"evenodd"
+                d=3D"M1.61523 15.6805C1.38171 15.8063 1.22299 16.0531 1.222=
+99 16.3369C1.22299 16.3387 1.223 16.3406 1.22301 16.3424L1.22298 16.3424V15=
+.458L1.61523 15.6805Z"
+                fill=3D"#6501E5"
+              />
+              <path
+                fill-rule=3D"evenodd"
+                clip-rule=3D"evenodd"
+                d=3D"M10.8285 10.3607C10.8609 10.2836 10.8787 10.1989 10.87=
+87 10.11C10.8787 9.97192 10.8356 9.84391 10.7621 9.73871L11.177 9.50391V9.7=
+8483C11.177 10.0165 11.0535 10.2306 10.8529 10.3466L10.8285 10.3607Z"
+                fill=3D"#9327FE"
+              />
+              <path
+                d=3D"M10.7676 9.75035C10.6564 9.40835 4.95098 5.57571 1.024=
+ 2.92067C0.891503 2.8311 0.955666 2.62469 1.1156 2.62469L5.79264 2.62466C5.=
+82555 2.62466 5.85768 2.63467 5.88477 2.65336L10.8968 6.11114C11.0724 6.232=
+27 11.1772 6.43197 11.1772 6.64528L11.1772 9.5123L10.7676 9.75035Z"
+                fill=3D"#9327FE"
+              />
+              <path
+                d=3D"M13.5156 13.2919C13.3794 13.2507 13.1751 13.2232 12.97=
+07 13.2232C12.4259 13.2232 11.5678 13.4429 11.2137 14.2116V13.2919H9.21143V=
+20.1147H11.2818V17.1357C11.2818 15.7766 12.0309 15.2824 12.8618 15.2824C13.=
+0661 15.2824 13.284 15.2962 13.5156 15.3511V13.2919Z"
+                fill=3D"#0556F3"
+              />
+              <path
+                d=3D"M17.7972 18.3987C17.0208 18.3987 16.2716 17.8358 16.27=
+16 16.6964C16.2716 15.5433 17.0208 15.0079 17.7972 15.0079C18.5872 15.0079 =
+19.3227 15.5433 19.3227 16.6964C19.3227 17.8496 18.5872 18.3987 17.7972 18.=
+3987ZM17.7972 13.0859C15.7813 13.0859 14.2013 14.5823 14.2013 16.6964C14.20=
+13 18.8105 15.7813 20.3206 17.7972 20.3206C19.8267 20.3206 21.393 18.8105 2=
+1.393 16.6964C21.393 14.5823 19.8267 13.0859 17.7972 13.0859Z"
+                fill=3D"#0556F3"
+              />
+              <path
+                d=3D"M22.249 20.4991C22.4397 21.7209 23.6792 22.9289 25.627=
+ 22.9289C28.1604 22.9289 29.2501 21.2267 29.2501 19.2636V13.2919H27.2751V14=
+.0194C27.0844 13.6625 26.4987 13.1683 25.3954 13.1683C23.543 13.1683 22.249=
+ 14.7058 22.249 16.5042C22.249 18.3987 23.5975 19.8264 25.3954 19.8264C26.3=
+761 19.8264 26.9618 19.4283 27.207 19.0576V19.3734C27.207 20.6089 26.5668 2=
+1.1168 25.5316 21.1168C24.7552 21.1168 24.2104 20.6364 24.0742 19.9774L22.2=
+49 20.4991ZM25.7768 18.0143C24.9459 18.0143 24.3194 17.4377 24.3194 16.5042=
+C24.3194 15.5707 25.0004 14.9941 25.7768 14.9941C26.5532 14.9941 27.2206 15=
+.5707 27.2206 16.5042C27.2206 17.4377 26.6213 18.0143 25.7768 18.0143Z"
+                fill=3D"#0556F3"
+              />
+              <path
+                d=3D"M35.3034 13.2919C35.1672 13.2507 34.9629 13.2232 34.75=
+86 13.2232C34.2138 13.2232 33.3557 13.4429 33.0015 14.2116V13.2919H30.9993V=
+20.1147H33.0696V17.1357C33.0696 15.7766 33.8188 15.2824 34.6496 15.2824C34.=
+8539 15.2824 35.0719 15.2962 35.3034 15.3511V13.2919Z"
+                fill=3D"#0556F3"
+              />
+              <path
+                d=3D"M36.2039 18.234C36.2039 19.3185 37.062 20.3069 38.5466=
+ 20.3069C39.4456 20.3069 40.0994 19.9225 40.4535 19.3459C40.4535 19.8127 40=
+.508 20.0598 40.5216 20.1147H42.3877C42.3741 20.0461 42.306 19.593 42.306 1=
+9.0576V15.7217C42.306 14.3215 41.5023 13.0859 39.3094 13.0859C37.3208 13.08=
+59 36.4218 14.3764 36.3401 15.3511L38.138 15.7217C38.1789 15.2138 38.5739 1=
+4.7196 39.2958 14.7196C39.9496 14.7196 40.2901 15.0628 40.2901 15.4609C40.2=
+901 15.6943 40.1675 15.8727 39.7998 15.9276L38.2061 16.1747C37.0892 16.3395=
+ 36.2039 17.0259 36.2039 18.234ZM39.0506 18.7968C38.4785 18.7968 38.247 18.=
+4536 38.247 18.0967C38.247 17.6162 38.5739 17.4103 39.0098 17.3416L40.2901 =
+17.1357V17.4377C40.2901 18.4948 39.6635 18.7968 39.0506 18.7968Z"
+                fill=3D"#0556F3"
+              />
+              <path
+                d=3D"M46.1184 20.1147V16.1885C46.1184 15.5707 46.5134 15.00=
+79 47.2353 15.0079C47.9844 15.0079 48.3249 15.5158 48.3249 16.161V20.1147H5=
+0.3681V16.1747C50.3681 15.5707 50.7631 15.0079 51.4986 15.0079C52.2341 15.0=
+079 52.5746 15.5158 52.5746 16.161V20.1147H54.5769V15.6943C54.5769 13.841 5=
+3.351 13.0859 52.0706 13.0859C51.1581 13.0859 50.5043 13.388 49.9731 14.156=
+7C49.6325 13.4841 48.9379 13.0859 47.9708 13.0859C47.2353 13.0859 46.3636 1=
+3.4703 46.023 14.0744V13.2919H44.048V20.1147H46.1184Z"
+                fill=3D"#0556F3"
+              />
+              <path
+                d=3D"M66.8053 20.1147V18.3163H63.6317L66.7508 15.0079V13.29=
+19H61.2072V15.0765H64.1084L61.1254 18.2751V20.1147H66.8053Z"
+                fill=3D"#0556F3"
+              />
+              <path
+                d=3D"M58.8262 20.1006H56.4457L57.146 15.6276H56.4457V13.134=
+8H59.5222V15.6276L58.8262 20.1006Z"
+                fill=3D"#065AFF"
+              />
+              <path
+                d=3D"M59.5222 8.63086H56.4457V11.5804H59.5222V8.63086Z"
+                fill=3D"#065AFF"
+              />
+              <defs>
+                <linearGradient
+                  id=3D"paint0_linear"
+                  x1=3D"3.04814"
+                  y1=3D"18.908"
+                  x2=3D"3.04814"
+                  y2=3D"12.7495"
+                  gradientUnits=3D"userSpaceOnUse"
+                >
+                  <stop stop-color=3D"#00A3FF" />
+                  <stop offset=3D"1" stop-color=3D"#0597EA" />
+                </linearGradient>
+                <linearGradient
+                  id=3D"paint1_linear"
+                  x1=3D"3.04814"
+                  y1=3D"12.9473"
+                  x2=3D"3.04814"
+                  y2=3D"9.83097"
+                  gradientUnits=3D"userSpaceOnUse"
+                >
+                  <stop stop-color=3D"#00A3FF" />
+                  <stop offset=3D"1" stop-color=3D"#0597EA" />
+                </linearGradient>
+                <linearGradient
+                  id=3D"paint2_linear"
+                  x1=3D"4.36361"
+                  y1=3D"11.8301"
+                  x2=3D"11.8546"
+                  y2=3D"7.62746"
+                  gradientUnits=3D"userSpaceOnUse"
+                >
+                  <stop stop-color=3D"#6501E5" />
+                  <stop offset=3D"1" stop-color=3D"#5F01D8" />
+                </linearGradient>
+              </defs>
+            </svg>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.programiz.com/sql/online-compiler/_next/static/css/c77a729866390d29.css
+
+@charset "utf-8";
+
+.CodeMirror { font-family: monospace; height: 300px; color: rgb(0, 0, 0); d=
+irection: ltr; }
+
+.CodeMirror-lines { padding: 4px 0px; }
+
+.CodeMirror pre.CodeMirror-line, .CodeMirror pre.CodeMirror-line-like { pad=
+ding: 0px 4px; }
+
+.CodeMirror-gutter-filler, .CodeMirror-scrollbar-filler { background-color:=
+ rgb(255, 255, 255); }
+
+.CodeMirror-gutters { border-right: 1px solid rgb(221, 221, 221); backgroun=
+d-color: rgb(247, 247, 247); white-space: nowrap; }
+
+.CodeMirror-linenumber { padding: 0px 3px 0px 5px; min-width: 20px; text-al=
+ign: right; color: rgb(153, 153, 153); white-space: nowrap; }
+
+.CodeMirror-guttermarker { color: rgb(0, 0, 0); }
+
+.CodeMirror-guttermarker-subtle { color: rgb(153, 153, 153); }
+
+.CodeMirror-cursor { border-left: 1px solid rgb(0, 0, 0); border-right: non=
+e; width: 0px; }
+
+.CodeMirror div.CodeMirror-secondarycursor { border-left: 1px solid silver;=
+ }
+
+.cm-fat-cursor .CodeMirror-cursor { width: auto; background: rgb(119, 238, =
+119); border: 0px !important; }
+
+.cm-fat-cursor div.CodeMirror-cursors { z-index: 1; }
+
+.cm-fat-cursor .CodeMirror-line::selection, .cm-fat-cursor .CodeMirror-line=
+ > span::selection, .cm-fat-cursor .CodeMirror-line > span > span::selectio=
+n { background: rgba(0, 0, 0, 0); }
+
+.cm-fat-cursor { caret-color: rgba(0, 0, 0, 0); }
+
+@keyframes blink {=20
+  50% { background-color: initial; }
+}
+
+.cm-tab { display: inline-block; text-decoration: inherit; }
+
+.CodeMirror-rulers { position: absolute; inset: -50px 0px 0px; overflow: hi=
+dden; }
+
+.CodeMirror-ruler { border-left: 1px solid rgb(204, 204, 204); top: 0px; bo=
+ttom: 0px; position: absolute; }
+
+.cm-s-default .cm-header { color: blue; }
+
+.cm-s-default .cm-quote { color: rgb(0, 153, 0); }
+
+.cm-negative { color: rgb(221, 68, 68); }
+
+.cm-positive { color: rgb(34, 153, 34); }
+
+.cm-header, .cm-strong { font-weight: 700; }
+
+.cm-em { font-style: italic; }
+
+.cm-link { text-decoration: underline; }
+
+.cm-strikethrough { text-decoration: line-through; }
+
+.cm-s-default .cm-keyword { color: rgb(119, 0, 136); }
+
+.cm-s-default .cm-atom { color: rgb(34, 17, 153); }
+
+.cm-s-default .cm-number { color: rgb(17, 102, 68); }
+
+.cm-s-default .cm-def { color: rgb(0, 0, 255); }
+
+.cm-s-default .cm-variable-2 { color: rgb(0, 85, 170); }
+
+.cm-s-default .cm-type, .cm-s-default .cm-variable-3 { color: rgb(0, 136, 8=
+5); }
+
+.cm-s-default .cm-comment { color: rgb(170, 85, 0); }
+
+.cm-s-default .cm-string { color: rgb(170, 17, 17); }
+
+.cm-s-default .cm-string-2 { color: rgb(255, 85, 0); }
+
+.cm-s-default .cm-meta, .cm-s-default .cm-qualifier { color: rgb(85, 85, 85=
+); }
+
+.cm-s-default .cm-builtin { color: rgb(51, 0, 170); }
+
+.cm-s-default .cm-bracket { color: rgb(153, 153, 119); }
+
+.cm-s-default .cm-tag { color: rgb(17, 119, 0); }
+
+.cm-s-default .cm-attribute { color: rgb(0, 0, 204); }
+
+.cm-s-default .cm-hr { color: rgb(153, 153, 153); }
+
+.cm-s-default .cm-link { color: rgb(0, 0, 204); }
+
+.cm-invalidchar, .cm-s-default .cm-error { color: red; }
+
+.CodeMirror-composing { border-bottom: 2px solid; }
+
+div.CodeMirror span.CodeMirror-matchingbracket { color: rgb(0, 187, 0); }
+
+div.CodeMirror span.CodeMirror-nonmatchingbracket { color: rgb(170, 34, 34)=
+; }
+
+.CodeMirror-matchingtag { background: rgba(255, 150, 0, 0.3); }
+
+.CodeMirror-activeline-background { background: rgb(232, 242, 255); }
+
+.CodeMirror { position: relative; overflow: hidden; background: rgb(255, 25=
+5, 255); }
+
+.CodeMirror-scroll { margin-bottom: -50px; margin-right: -50px; padding-bot=
+tom: 50px; height: 100%; outline: none; position: relative; z-index: 0; ove=
+rflow: scroll !important; }
+
+.CodeMirror-sizer { position: relative; border-right: 50px solid rgba(0, 0,=
+ 0, 0); }
+
+.CodeMirror-gutter-filler, .CodeMirror-hscrollbar, .CodeMirror-scrollbar-fi=
+ller, .CodeMirror-vscrollbar { position: absolute; z-index: 6; display: non=
+e; outline: none; }
+
+.CodeMirror-vscrollbar { right: 0px; top: 0px; overflow: hidden scroll; }
+
+.CodeMirror-hscrollbar { bottom: 0px; left: 0px; overflow: scroll hidden; }
+
+.CodeMirror-scrollbar-filler { right: 0px; bottom: 0px; }
+
+.CodeMirror-gutter-filler { left: 0px; bottom: 0px; }
+
+.CodeMirror-gutters { position: absolute; left: 0px; top: 0px; min-height: =
+100%; z-index: 3; }
+
+.CodeMirror-gutter { white-space: normal; height: 100%; display: inline-blo=
+ck; vertical-align: top; margin-bottom: -50px; }
+
+.CodeMirror-gutter-wrapper { position: absolute; z-index: 4; background: no=
+ne !important; border: none !important; }
+
+.CodeMirror-gutter-background { position: absolute; top: 0px; bottom: 0px; =
+z-index: 4; }
+
+.CodeMirror-gutter-elt { position: absolute; cursor: default; z-index: 4; }
+
+.CodeMirror-gutter-wrapper ::selection { background-color: initial; }
+
+.CodeMirror-lines { cursor: text; min-height: 1px; }
+
+.CodeMirror pre.CodeMirror-line, .CodeMirror pre.CodeMirror-line-like { bor=
+der-radius: 0px; border-width: 0px; background: rgba(0, 0, 0, 0); font-fami=
+ly: inherit; font-size: inherit; margin: 0px; white-space: pre; overflow-wr=
+ap: normal; line-height: inherit; color: inherit; z-index: 2; position: rel=
+ative; overflow: visible; -webkit-tap-highlight-color: transparent; font-fe=
+ature-settings: "calt"; font-variant-ligatures: contextual; }
+
+.CodeMirror-wrap pre.CodeMirror-line, .CodeMirror-wrap pre.CodeMirror-line-=
+like { overflow-wrap: break-word; white-space: pre-wrap; word-break: normal=
+; }
+
+.CodeMirror-linebackground { position: absolute; inset: 0px; z-index: 0; }
+
+.CodeMirror-linewidget { position: relative; z-index: 2; padding: 0.1px; }
+
+.CodeMirror-rtl pre { direction: rtl; }
+
+.CodeMirror-code { outline: none; }
+
+.CodeMirror-gutter, .CodeMirror-gutters, .CodeMirror-linenumber, .CodeMirro=
+r-scroll, .CodeMirror-sizer { box-sizing: initial; }
+
+.CodeMirror-measure { position: absolute; width: 100%; height: 0px; overflo=
+w: hidden; visibility: hidden; }
+
+.CodeMirror-cursor { position: absolute; pointer-events: none; }
+
+.CodeMirror-measure pre { position: static; }
+
+div.CodeMirror-cursors { visibility: hidden; position: relative; z-index: 3=
+; }
+
+.CodeMirror-focused div.CodeMirror-cursors, div.CodeMirror-dragcursors { vi=
+sibility: visible; }
+
+.CodeMirror-selected { background: rgb(217, 217, 217); }
+
+.CodeMirror-focused .CodeMirror-selected { background: rgb(215, 212, 240); =
+}
+
+.CodeMirror-crosshair { cursor: crosshair; }
+
+.CodeMirror-line::selection, .CodeMirror-line > span::selection, .CodeMirro=
+r-line > span > span::selection { background: rgb(215, 212, 240); }
+
+.cm-searching { background-color: rgba(255, 255, 0, 0.4); }
+
+.cm-force-border { padding-right: 0.1px; }
+
+@media print {
+  .CodeMirror div.CodeMirror-cursors { visibility: hidden; }
+}
+
+.cm-tab-wrap-hack::after { content: ""; }
+
+span.CodeMirror-selectedtext { background: none; }
+
+.cm-s-material.CodeMirror { background-color: rgb(38, 50, 56); color: rgb(2=
+38, 255, 255); }
+
+.cm-s-material .CodeMirror-gutters { background: rgb(38, 50, 56); color: rg=
+b(84, 110, 122); border: none; }
+
+.cm-s-material .CodeMirror-guttermarker, .cm-s-material .CodeMirror-gutterm=
+arker-subtle, .cm-s-material .CodeMirror-linenumber { color: rgb(84, 110, 1=
+22); }
+
+.cm-s-material .CodeMirror-cursor { border-left: 1px solid rgb(255, 204, 0)=
+; }
+
+.cm-s-material .cm-animate-fat-cursor, .cm-s-material.cm-fat-cursor .CodeMi=
+rror-cursor { background-color: rgba(93, 109, 92, 0.5) !important; }
+
+.cm-s-material div.CodeMirror-selected, .cm-s-material.CodeMirror-focused d=
+iv.CodeMirror-selected { background: rgba(128, 203, 196, 0.2); }
+
+.cm-s-material .CodeMirror-line::selection, .cm-s-material .CodeMirror-line=
+ > span::selection, .cm-s-material .CodeMirror-line > span > span::selectio=
+n { background: rgba(128, 203, 196, 0.2); }
+
+.cm-s-material .CodeMirror-activeline-background { background: rgba(0, 0, 0=
+, 0.5); }
+
+.cm-s-material .cm-keyword { color: rgb(199, 146, 234); }
+
+.cm-s-material .cm-operator { color: rgb(137, 221, 255); }
+
+.cm-s-material .cm-variable-2 { color: rgb(238, 255, 255); }
+
+.cm-s-material .cm-type, .cm-s-material .cm-variable-3 { color: rgb(240, 11=
+3, 120); }
+
+.cm-s-material .cm-builtin { color: rgb(255, 203, 107); }
+
+.cm-s-material .cm-atom { color: rgb(247, 140, 108); }
+
+.cm-s-material .cm-number { color: rgb(255, 83, 112); }
+
+.cm-s-material .cm-def { color: rgb(130, 170, 255); }
+
+.cm-s-material .cm-string { color: rgb(195, 232, 141); }
+
+.cm-s-material .cm-string-2 { color: rgb(240, 113, 120); }
+
+.cm-s-material .cm-comment { color: rgb(84, 110, 122); }
+
+.cm-s-material .cm-variable { color: rgb(240, 113, 120); }
+
+.cm-s-material .cm-tag { color: rgb(255, 83, 112); }
+
+.cm-s-material .cm-meta { color: rgb(255, 203, 107); }
+
+.cm-s-material .cm-attribute, .cm-s-material .cm-property { color: rgb(199,=
+ 146, 234); }
+
+.cm-s-material .cm-qualifier, .cm-s-material .cm-type, .cm-s-material .cm-v=
+ariable-3 { color: rgb(222, 203, 107); }
+
+.cm-s-material .cm-error { color: rgb(255, 255, 255); background-color: rgb=
+(255, 83, 112); }
+
+.cm-s-material .CodeMirror-matchingbracket { text-decoration: underline; co=
+lor: rgb(255, 255, 255) !important; }
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.programiz.com/sql/online-compiler/_next/static/css/942a5145018ad72c.css
+
+@charset "utf-8";
+
+.EZDrawer .EZDrawer__checkbox { display: none; }
+
+.EZDrawer .EZDrawer__checkbox:checked ~ .EZDrawer__overlay { display: block=
+; opacity: 1; }
+
+.EZDrawer .EZDrawer__checkbox:checked ~ .EZDrawer__container { visibility: =
+visible; transform: translateZ(0px) !important; }
+
+.EZDrawer .EZDrawer__overlay { display: none; height: 100vh; left: 0px; pos=
+ition: fixed; top: 0px; width: 100%; }
+
+.EZDrawer .EZDrawer__container { position: fixed; visibility: hidden; backg=
+round: rgb(255, 255, 255); transition: all; box-shadow: rgba(0, 0, 0, 0.1) =
+0px 0px 10px 5px; }
+
+:root { --primary-svg-fill: #25265e; --editor-text-color: #25265e; --primar=
+y-background: #fff; --output-header-color: #fbfbfb; --secondary-background:=
+ #f5f5f5; --primary-border-color: #d3dce6; --secondary-text-color: #007efa;=
+ --primary-button-color: #fff; --mob-view-border-color: #0556f3; --base-bac=
+kground-color: #f9fafc; --secondary-border-color: #0556f3; --hover-backgrou=
+nd-color: #0047d1; --table-background-color: #f8faff; --basic-background-co=
+lor: #fff; --primary-border-bar-color: #d3dce6; --plusbtn-background-color:=
+ #f5f8ff; --primary-color: #25265ede; --seconday-color: #25265eab; --hover-=
+color: var(--secondary-background); --cta-border-color: var(--secondary-bor=
+der-color); --cta-text-color: #0556f3; --primary-box-shadow: #0597ea14; --p=
+rimary-option-box-shadow: 0px 2px 8px #0b010114; }
+
+[data-theme=3D"dark"] { --primary-color: #fff; --seconday-color: #fff; --pr=
+imary-box-shadow: #fff; --primary-svg-fill: #fff; --editor-text-color: #fff=
+; --primary-background: #1f2023; --output-header-color: #1f2023; --secondar=
+y-background: #1c2130; --secondary-text-color: #01c3dd; --primary-button-co=
+lor: #fff; --mob-view-border-color: #01c3dd; --base-background-color: #1f20=
+23; --secondary-border-color: #0556f3; --hover-background-color: #0047d1; -=
+-table-background-color: #1f2023; --basic-background-color: #2d2f34; --prim=
+ary-border-bar-color: #fff; --plusbtn-background-color: #f5f8ff; --hover-co=
+lor: var(--secondary-border-color); --cta-border-color: var(--primary-color=
+); --cta-text-color: var(--primary-color); --primary-border-color: #fff3; -=
+-primary-option-box-shadow: 0px 2px 8px #fff3; }
+
+.pc-view { display: none; }
+
+.svg-view { fill: var(--primary-svg-fill); }
+
+.svg-view-stroke { stroke: var(--primary-svg-fill); }
+
+.svg-view-stroke-options { stroke: var(--secondary-border-color); }
+
+header { display: flex; align-items: center; justify-content: space-between=
+; padding-left: 16px; border-bottom: 1px solid var(--primary-border-color);=
+ background-color: var(--primary-background); height: 52px; }
+
+.editor-name { color: var(--editor-text-color); font-family: EuclidCircular=
+A-Regular; font-weight: 400; }
+
+.editor-name, .mobile-editor-name { font-size: 10px; line-height: 15px; }
+
+.sql-section { height: calc(-53px + 100vh); }
+
+.header-bar { background-color: var(--basic-background-color) !important; }
+
+.sql-editor__area { height: 55%; }
+
+.editor-topbar { display: flex; justify-content: space-between; position: r=
+elative; }
+
+.input-tab { border-left: 1px solid var(--primary-border-color); border-rig=
+ht: 1px solid var(--primary-border-color); padding: 9px 16px 12px; backgrou=
+nd-color: var(--secondary-background); font-weight: 500; }
+
+.editor-btn__wrapper { border-bottom: 1px solid var(--primary-border-color)=
+; width: 100%; justify-content: flex-end; position: relative; }
+
+.editor-btn__wrapper, .options-list { display: flex; align-items: center; b=
+ackground-color: var(--primary-background); }
+
+.options-list { top: 44px; z-index: 1; width: 71px; height: 49px; color: rg=
+b(0, 0, 0); right: 126px; position: absolute; border-radius: 2px; justify-c=
+ontent: center; box-shadow: var(--primary-option-box-shadow); }
+
+.options-list ul { width: 100%; }
+
+.options-list ul li { font-size: 12px; font-weight: 400; line-height: 20px;=
+ padding-left: 12px; color: var(--seconday-color); font-family: EuclidCircu=
+larA-Regular; }
+
+.options-list ul li:hover { cursor: pointer; background-color: var(--hover-=
+color); }
+
+.editor-btn-list { display: flex; }
+
+.editor-btn-list__item { margin-right: 16px; }
+
+.editor-btn { border: 1px solid var(--primary-border-color); padding: 6px; =
+cursor: pointer; border-radius: 2px; background-color: initial; }
+
+.cta-btn { border: 0px; color: var(--primary-button-color); font-size: 14px=
+; cursor: pointer; line-height: 20px; padding: 6px 16px; border-radius: 2px=
+; font-style: normal; margin-right: 16px; background-color: var(--secondary=
+-border-color); font-weight: 700 !important; }
+
+.cta-btn:hover { background-color: var(--hover-background-color); }
+
+.shrink-btn { border: 1px solid var(--primary-border-color); border-radius:=
+ 4px; padding: 3px; top: 12px; left: -12px; cursor: pointer; }
+
+.accordion-pointer, .shrink-btn { position: absolute; background-color: var=
+(--primary-background); z-index: 1; }
+
+.accordion-pointer { width: 5.05px; height: 5.05px; left: 56px; top: -3px; =
+transform: matrix(0.71, -0.6, 0.83, 0.71, 0, 0); }
+
+.shrink-btn svg { color: var(--primary-color); }
+
+.shrink-btn--left svg { transform: rotate(180deg); }
+
+.shrink-btn--right-side svg { transform: rotate(0deg); }
+
+.shrink-btn--left-side, .shrink-btn--right { float: left; left: calc(100% -=
+ 12px); }
+
+.shrink-btn--left-side { transform: rotate(180deg); }
+
+.sql-editor-input__area { height: calc(100% - 35px); }
+
+.sql-editor-input__area, textarea { background-color: var(--secondary-backg=
+round); }
+
+textarea { width: calc(100% - 41px); font-family: DroidSansMono; height: 10=
+0%; overflow-wrap: break-word; margin-left: 41px; border: 0px; outline: non=
+e; font-size: 14px; line-height: 20px; padding: 12px 27px 2px 0px; resize: =
+none; }
+
+.output__wrapper { height: 45%; background: var(--output-header-color); }
+
+.output-header__container { background-color: var(--output-header-color); b=
+order: 1px solid var(--primary-border-color); }
+
+.output-header__list { display: flex; }
+
+.output-header { margin-right: 24px; white-space: nowrap; padding: 20px 0px=
+ 6px; text-align: center; width: calc(33.3333%); cursor: pointer; color: va=
+r(--seconday-color); font-weight: 500; line-height: 16px; font-size: 14px; =
+}
+
+.output-header__active { border-bottom-width: 1px; border-bottom-style: sol=
+id; border-color: var(--mob-view-border-color); color: var(--mob-view-borde=
+r-color); }
+
+.table-info__active { border-bottom-width: 1px; border-bottom-style: solid;=
+ border-color: var(--secondary-border-color); color: var(--secondary-border=
+-color); }
+
+.available-table__active { border-bottom-width: 1px; border-bottom-style: s=
+olid; border-color: var(--mob-view-border-color); color: var(--mob-view-bor=
+der-color); }
+
+.output-table { padding: 12px 16px 12px 20px; overflow: auto; height: calc(=
+100% - 44px); background-color: var(--output-header-color); }
+
+table { border-radius: 4px; }
+
+td, th { font-size: 14px; line-height: 20px; font-weight: 400; }
+
+th { background-color: var(--table-background-color); color: var(--editor-t=
+ext-color); }
+
+td { background-color: var(--primary-background); color: var(--primary-colo=
+r); }
+
+table tr td, table tr th { padding: 4px 18px; text-align: left; min-width: =
+48px; }
+
+.table-info { display: flex; font-size: 12px; margin: 26px 0px 24px; border=
+-bottom: 1px solid var(--primary-border-color); }
+
+.last-table-info { display: flex; font-size: 12px; margin: 24px 0px; }
+
+.container { padding: 0px 16px 12px; }
+
+.table-info__button { border: 1px solid var(--secondary-text-color); color:=
+ var(--secondary-text-color); border-radius: 4px; background-color: var(--p=
+rimary-background); cursor: pointer; padding: 6px 33px 6px 34px; text-align=
+: center; font-family: EuclidCircularA-Medium; font-style: normal; font-siz=
+e: 14px; line-height: 20px; }
+
+.table-info__content-details li { padding-top: 4px; font-size: 12px; line-h=
+eight: 16px; }
+
+.table-info__content-details li::before { content: ""; }
+
+.table-info__content-details--blue { color: var(--secondary-text-color); }
+
+.table-info h2 { font-size: 14px; font-weight: 500; }
+
+.table-info__content { padding-left: 6px; }
+
+.plus-btn { border: 1px solid var(--secondary-border-color); color: var(--s=
+econdary-border-color); font-size: 12px; border-radius: 4px; background-col=
+or: var(--plusbtn-background-color); font-weight: 500; line-height: 8px; pa=
+dding: 16px; margin-top: 24px; margin-left: -21px; position: absolute; disp=
+lay: none; cursor: pointer; }
+
+.table-info__content ul { list-style-type: none; position: relative; }
+
+.table-info__content li { list-style-type: none; border-left: 2px solid var=
+(--primary-border-bar-color); margin-left: -18px; }
+
+.table-info__content li:first-child { border-radius: 2px; }
+
+.table-info__content li div { padding-left: 16px; position: relative; font-=
+weight: 500; }
+
+.table-info__content li div::before { content: ""; position: absolute; top:=
+ -50%; left: -2px; bottom: 50%; width: 10px; border-bottom-color: ; border-=
+bottom-style: ; border-bottom-width: ; border-left-color: ; border-left-sty=
+le: ; border-left-width: ; border-image-source: ; border-image-slice: ; bor=
+der-image-width: ; border-image-outset: ; border-image-repeat: ; border-top=
+: 0px rgba(0, 0, 0, 0); border-right: 0px rgba(0, 0, 0, 0); }
+
+.table-info__content ul > li:last-child { border-left: 2px solid rgba(0, 0,=
+ 0, 0); }
+
+.table-info__content-details { font-size: 12px; line-height: 16px; padding-=
+top: 6px; color: var(--seconday-color); font-family: EuclidCircularA-Medium=
+; padding-bottom: 24px; font-weight: 400; }
+
+.table-data { overflow-x: auto; padding-bottom: 16px; }
+
+.available-table__wrapper { width: calc(50% - 203px); background-color: var=
+(--primary-background); }
+
+.available-tables { overflow: auto; height: calc(100% - 20px); padding-top:=
+ 0px; padding-bottom: 12px; }
+
+.available-table__wrapper table { padding-top: 8px; background-color: initi=
+al; }
+
+.table-area { margin: 16px 16px 24px; }
+
+.CodeMirror-gutter.CodeMirror-linenumbers { background: var(--secondary-bac=
+kground); }
+
+.mobile-navbar-logo-wrapper { display: flex; }
+
+.hamburger-wrapper { margin-top: 16px; margin-bottom: 12px; }
+
+.left-arrow-closer { float: right; padding: 23px 0px 0px 16px !important; }
+
+.error-message { padding: 2px; }
+
+.CodeMirror-scroll { padding-left: 18px; }
+
+.compiler-header-ad { display: none; }
+
+.compiler-header-cta { text-decoration: none; border: 1px solid var(--cta-b=
+order-color); color: var(--cta-text-color); font-size: 12px; box-sizing: bo=
+rder-box; border-radius: 4px; padding: 6px 16px; margin-right: 16px; backgr=
+ound-color: var(--table-background-color); font-weight: 500; }
+
+.CodeMirror-code { font-weight: 400 !important; }
+
+.success-message { padding: 20px; }
+
+.EZDrawer .EZDrawer__container { overflow-y: auto !important; }
+
+.output-wrapper { height: 45%; }
+
+.output-table__table { margin-bottom: 6px; }
+
+body, html { font-size: 100%; height: 100vh; overflow: hidden; background-c=
+olor: var(--primary-background); }
+
+@font-face { font-family: EuclidCircularA-Bold; src: url("/sql/online-compi=
+ler/_next/static/media/EuclidCircularA-Bold.00c4c8ae.otf"); }
+
+@font-face { font-family: EuclidCircularA-Medium; src: url("/sql/online-com=
+piler/_next/static/media/EuclidCircularA-Medium.3bcf5b64.otf"); }
+
+@font-face { font-family: EuclidCircularA-Regular; src: url("/sql/online-co=
+mpiler/_next/static/media/EuclidCircularA-Regular.e914b44c.otf"); }
+
+@font-face { font-family: EuclidCircularA-Light; src: url("/sql/online-comp=
+iler/_next/static/media/EuclidCircularA-Light.e1a694d0.otf"); }
+
+@font-face { font-family: DroidSansMono; font-style: normal; src: url("/sql=
+/online-compiler/_next/static/media/DroidSansMono.29a072a4.ttf"); }
+
+body { background-color: var(--base-background-color); color: var(--editor-=
+text-color); font-feature-settings: "kern" 0; font-kerning: none; text-rend=
+ering: optimizelegibility; -webkit-font-smoothing: antialiased; font-family=
+: EuclidCircularA-Regular; }
+
+ol, ul { list-style: none; }
+
+a { color: var(--secondary-border-color); outline: none; text-decoration: n=
+one; font-size: 14px; display: inline-block; }
+
+img { max-width: 100%; vertical-align: top; }
+
+svg { display: block !important; }
+
+h1 { font-size: 10px; line-height: 15px; }
+
+h1, h2 { font-weight: 400; color: var(--editor-text-color); }
+
+h2 { font-size: 16px; line-height: 24px; }
+
+h2, h3 { font-family: EuclidCircularA-Medium; }
+
+h3 { font-size: 14px; line-height: 20px; color: var(--editor-text-color); f=
+ont-weight: 500; }
+
+.table-info__content h3 { font-weight: 500; margin-top: 5px; }
+
+table { border-collapse: initial; border-spacing: 0px; width: 100%; backgro=
+und-color: var(--secondary-background); }
+
+th { border-top: 1px solid var(--primary-border-color); border-bottom: 1px =
+solid var(--primary-border-color); border-right: 1px solid var(--primary-bo=
+rder-color); font-weight: 500; }
+
+tr th { color: var(--editor-text-color); font-family: EuclidCircularA-Mediu=
+m; }
+
+tr td, tr th { font-weight: 500; }
+
+tr td { font-family: EuclidCircularA-Regular; color: var(--primary-color); =
+}
+
+td:first-of-type, th:first-of-type { border-left: 1px solid var(--primary-b=
+order-color); }
+
+td { border-right: 1px solid var(--primary-border-color); border-bottom: 1p=
+x solid var(--primary-border-color); min-width: 100px; }
+
+table tr:first-child th:first-child { border-top-left-radius: 4px; }
+
+table tr:first-child th:last-child { border-top-right-radius: 4px; }
+
+table tr:last-child td:first-child { border-bottom-left-radius: 4px; }
+
+table tr:last-child td:last-child { border-bottom-right-radius: 4px; }
+
+table { min-width: auto; }
+
+.CodeMirror-scroll, .react-codemirror2 { background-color: var(--secondary-=
+background); }
+
+.react-codemirror2 { font-family: DroidSansMono; height: 100%; overflow-wra=
+p: break-word; border: 0px; outline: none; font-size: 14px; line-height: 20=
+px; resize: none; }
+
+.CodeMirror, .cm-s-xq-light { height: 100% !important; }
+
+@media screen and (max-width: 759px) {
+  body { overflow: auto; }
+}
+
+@media screen and (min-width: 1120px) {
+  .pc-view { display: block !important; }
+  .mobile-view { display: none; }
+  header { height: 52px; }
+  .header-style, header { display: flex; justify-content: space-between; al=
+ign-items: center; padding: 12px 24px; border-bottom: 1px solid var(--prima=
+ry-border-color); background-color: var(--primary-background); }
+  .header-style { height: 102px; }
+  .options-list { right: 134px; }
+  .header-content { display: flex; }
+  h1 { padding-top: 7px; font-size: 14px; line-height: 20px; margin-left: 1=
+2px; font-family: EuclidCircularA-Regular; font-weight: 400; }
+  .header-content--maximized header { height: 103px; }
+  .header-content--maximized { display: block; }
+  .header-content--maximized .logo svg { width: 84px; height: 24px; }
+  .header-content--maximized h1 { margin-left: 1px; }
+  .header-content--maximized .available-tables, .header-content--maximized =
+.sql-content { height: calc(-103px + 100vh); }
+  .sql-content { display: flex; height: calc(-52px + 100vh); }
+  .table-info__wrapper { background-color: var(--primary-background); min-w=
+idth: 203px; overflow-y: auto; }
+  .hide-available-table__wrapper, .hide-table-info__wrapper { background-co=
+lor: var(--primary-background); width: 40px; }
+  .container { margin-top: 26px; padding: 0px 16px 12px; }
+  .table-info { display: flex; font-size: 12px; margin: 26px 0px 24px; bord=
+er-bottom: 1px solid var(--primary-border-color); }
+  .last-table-info { display: flex; font-size: 12px; margin: 24px 0px; }
+  .sql-section { width: 50%; flex-grow: 1; border-left: 1px solid var(--pri=
+mary-border-color); border-right: 1px solid var(--primary-border-color); }
+  .sql-editor__area { height: 55%; }
+  .editor-topbar { position: relative; }
+  h2 { font-size: 16px; }
+  .input-tab { padding: 12px 24px; border-left: 0px; }
+  .sql-editor-input__area { height: calc(100% - 45px); }
+  .error-message { padding: 22px; font-size: 15px; }
+  .editor-name { font-size: 14px; line-height: 16px; font-family: EuclidCir=
+cularA-Regular; font-weight: 400; }
+  .editor-btn__wrapper { display: flex; align-items: center; border-bottom:=
+ 1px solid var(--primary-border-color); width: 100%; justify-content: flex-=
+end; background-color: var(--primary-background); }
+  .editor-btn__wrapper li { border-left: 0px; }
+  .cta-btn { margin-right: 24px; }
+  .compiler-header-cta { font-size: 14px; padding: 10px 16px; margin-right:=
+ 0px; }
+  .output__wrapper { border-top: 1px solid var(--primary-border-color); bac=
+kground-color: var(--primary-background); height: 50%; }
+  .available-tables { overflow: auto; height: calc(100% - 49px); padding-to=
+p: 0px; padding-bottom: 12px; }
+  .output-area { overflow-y: auto; height: calc(100% - 49px); }
+  .section-table-title { padding: 12px 16px 11px; font-style: normal; font-=
+size: 16px; border-bottom: 1px solid var(--primary-border-color); margin-le=
+ft: 0px; font-weight: 500; }
+  .output-area__table { overflow-x: auto; padding-bottom: 16px; margin: 16p=
+x 16px 0px; }
+  td { min-width: 105px; }
+  .available-table__wrapper { width: calc(50% - 203px); background-color: v=
+ar(--primary-background); }
+  .compiler-header-ad { display: flex; width: 728px; min-height: 90px; alig=
+n-items: center; justify-content: center; }
+  .compiler-header-ad-block { display: none; }
+  #carbonads { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", =
+Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", Helvetica, Arial,=
+ sans-serif; --width: 728px; --font-size: 22px; display: block; overflow: h=
+idden; max-width: var(--width); position: relative; background-color: rgb(2=
+52, 252, 252); border: 1px solid rgb(238, 238, 238); font-size: var(--font-=
+size); box-sizing: border-box; margin: 36px 0px; max-height: 90px; }
+  .detail #carbonads { margin-top: 12px; }
+  #carbonads a { text-decoration: none; }
+  #carbonads a, #carbonads a:hover { color: inherit; }
+  .carbon-wrap { display: flex; align-items: center; }
+  carbon-img { display: block; float: left; margin: 0px; max-width: var(--w=
+idth); line-height: 1; }
+  .carbon-img img { display: block; margin: 0px; height: 90px; width: auto;=
+ }
+  .carbon-text { display: block; float: left; padding: 0px 1em; line-height=
+: 1.35; max-width: calc(100% - 2em - 130px); text-align: left; }
+  .carbon-poweredby { display: block; position: absolute; bottom: 0px; righ=
+t: 0px; padding: 6px 10px; background: repeating-linear-gradient(-45deg, rg=
+ba(0, 0, 0, 0), rgba(0, 0, 0, 0) 5px, rgba(0, 0, 0, 0.024) 0px, rgba(0, 0, =
+0, 0.024) 10px) rgba(241, 243, 244, 0.8); text-align: center; text-transfor=
+m: uppercase; letter-spacing: 0.5px; font-weight: 601; font-size: 8px; bord=
+er-top-left-radius: 4px; line-height: 1; }
+  #carbonads { margin: 6px 0px !important; }
+  #carbon-block, #div-gpt-ad-Programizcom36786 { display: block; }
+  @media only screen and (min-width: 320px) and (max-width: 759px) {
+  .carbon-text { font-size: 14px; }
+}
+}
+
+@media screen and (max-width: 1120px) {
+  .table-name { padding-bottom: 10px; }
+  #carbon-block, #div-gpt-ad-Programizcom36786 { display: none; }
+}
+
+.adSpinner { display: none; }
+
+* { padding: 0px; margin: 0px; }
+
+*, .summer-sale-popup { box-sizing: border-box; }
+
+.summer-sale-popup { gap: 16px; display: flex; left: 40px; bottom: 40px; co=
+lor: rgb(37, 38, 94); max-width: 290px; position: absolute; border-radius: =
+4px; padding: 24px 20px; flex-direction: column; background-color: var(--pr=
+imary-background); border: 1px solid rgb(211, 220, 230); font-family: eucli=
+d_circular, sans-serif; }
+
+@media (max-width: 768px) {
+  .summer-sale-popup { display: none; }
+}
+
+.summer-sale-popup h3 { margin: 0px; font-size: 18px; font-weight: 500; lin=
+e-height: 28px; }
+
+.summer-sale-popup h5 { margin: 0px; font-size: 14px; font-weight: 400; lin=
+e-height: 20px; color: var(--editor-text-color); }
+
+.summer-sale-popup a { width: 250px; font-weight: 600; border-radius: 4px; =
+padding: 12px 16px; text-align: center; text-decoration: none; box-sizing: =
+border-box; cursor: pointer; background: rgb(5, 86, 243); font-size: 14px; =
+line-height: 20px; color: rgb(255, 255, 255); border: none; outline: none; =
+z-index: 109; }
+
+.summer-sale-popup .summer-sale-container { gap: 4px; display: flex; max-wi=
+dth: 230px; flex-direction: column; }
+
+.svg-grey { height: 15px; }
+
+.close-pop-up-btn path { opacity: 0.3; fill-opacity: 1; stroke-opacity: 1; =
+fill: var(--editor-text-color); }
+
+.close-pop-up-btn { border: none; margin: 0px 20px 0px 0px; background: rgb=
+a(0, 0, 0, 0); cursor: pointer; }
+
+.close-icon-container-summer-sale { top: 16px; right: 16px; position: absol=
+ute; }
+
+.close-icon-container-summer-sale button { padding: 0px; }
+
+.run { border: none; z-index: 109; outline: none; color: rgb(255, 255, 255)=
+; cursor: pointer; font-size: 14px; padding: 6px 16px; line-height: 20px; f=
+ont-weight: 700; border-radius: 4px; background: rgb(5, 86, 243); }
+
+.run:hover { background: rgb(0, 71, 209); }
+
+.notice-bar-top { display: flex; color: rgb(255, 255, 255); align-items: ce=
+nter; background-color: rgb(46, 46, 46); padding: 12px 56px 12px 64px; just=
+ify-content: space-between; }
+
+.notice-bar-top__message { gap: 16px; display: flex; align-items: center; }
+
+.discount { width: 48px; height: 48px; display: flex; border-radius: 50%; a=
+lign-items: center; flex-direction: column; justify-content: center; backgr=
+ound: linear-gradient(90deg, rgb(240, 147, 251), rgb(245, 87, 108)); }
+
+.discount .sale-discount-secondary { line-height: 10px; font-size: 11.7006p=
+x; }
+
+.discount .sale-discount-first, .discount .sale-discount-secondary { color:=
+ rgb(46, 46, 46); font-weight: 700; font-style: normal; transform: rotate(-=
+11deg); font-family: EuclidCircularA-Regular; }
+
+.discount .sale-discount-first { line-height: 17px; text-align: center; fon=
+t-size: 15.6007px; }
+
+.message-description { gap: 3px; display: flex; color: rgb(255, 255, 255); =
+}
+
+.message-description, .notice-bar-top__message .message-description--link-u=
+nderlined { font-size: 20px; font-weight: 500; line-height: 30px; font-styl=
+e: normal; font-family: EuclidCircularA-Regular; }
+
+.notice-bar-top__message .message-description--link-underlined { text-decor=
+ation: underline; color: rgb(245, 90, 116) !important; }
+
+.notice-bar-top .sale-time-end { font-family: EuclidCircularA-Regular; font=
+-style: normal; font-weight: 500; font-size: 18px; line-height: 28px; text-=
+align: right; color: rgb(255, 255, 255); }
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-a000386d-11b8-4eeb-ae41-c73be9583e3d@mhtml.blink
+
+@charset "utf-8";
+
+.unic { -webkit-font-smoothing: antialiased; line-height: 1.15; text-size-a=
+djust: 100%; }
+
+.unic main { display: block; }
+
+.unic h1 { font-size: 2em; margin: 0.67em 0px; }
+
+.unic hr { box-sizing: content-box; height: 0px; overflow: visible; }
+
+.unic pre { font-family: monospace, monospace; font-size: 1em; }
+
+.unic a { background-color: transparent; }
+
+.unic abbr[title] { border-bottom: none; text-decoration: underline dotted;=
+ }
+
+.unic b, .unic strong { font-weight: bolder; }
+
+.unic code, .unic kbd, .unic samp { font-family: monospace, monospace; font=
+-size: 1em; }
+
+.unic small { font-size: 80%; }
+
+.unic sub, .unic sup { font-size: 75%; line-height: 0; position: relative; =
+vertical-align: baseline; }
+
+.unic sub { bottom: -0.25em; }
+
+.unic sup { top: -0.5em; }
+
+.unic img { border-style: none; }
+
+.unic button, .unic input, .unic optgroup, .unic select, .unic textarea { f=
+ont-family: inherit; font-size: 100%; line-height: 1.15; margin: 0px; }
+
+.unic button, .unic input { overflow: visible; }
+
+.unic button, .unic select { text-transform: none; }
+
+.unic [type=3D"button"], .unic [type=3D"reset"], .unic [type=3D"submit"], .=
+unic button { appearance: button; }
+
+.unic fieldset { padding: 0.35em 0.75em 0.625em; }
+
+.unic legend { box-sizing: border-box; color: inherit; display: table; max-=
+width: 100%; padding: 0px; white-space: normal; }
+
+.unic progress { vertical-align: baseline; }
+
+.unic textarea { overflow: auto; }
+
+.unic [type=3D"checkbox"], .unic [type=3D"radio"] { box-sizing: border-box;=
+ padding: 0px; }
+
+.unic [type=3D"number"]::-webkit-inner-spin-button, .unic [type=3D"number"]=
+::-webkit-outer-spin-button { height: auto; }
+
+.unic [type=3D"search"] { appearance: textfield; outline-offset: -2px; }
+
+.unic [type=3D"search"]::-webkit-search-decoration { appearance: none; }
+
+.unic ::-webkit-file-upload-button { appearance: button; font: inherit; }
+
+.unic details { display: block; }
+
+.unic summary { display: list-item; }
+
+.unic [hidden], .unic template { display: none; }
+
+.unic { box-sizing: border-box; font-family: sans-serif; }
+
+.unic *, .unic ::after, .unic ::before { box-sizing: inherit; }
+
+.unic blockquote, .unic dd, .unic dl, .unic figure, .unic h1, .unic h2, .un=
+ic h3, .unic h4, .unic h5, .unic h6, .unic hr, .unic p, .unic pre { margin:=
+ 0px; }
+
+.unic button { background: transparent; padding: 0px; white-space: normal; =
+}
+
+.unic button:focus { outline: -webkit-focus-ring-color auto 5px; }
+
+.unic fieldset, .unic ol, .unic ul { margin: 0px; padding: 0px; }
+
+.unic ol, .unic ul { list-style: none; }
+
+.unic * { font-weight: 400; height: auto; line-height: 1.5; font-family: -a=
+pple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Aria=
+l, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe U=
+I Symbol", "Noto Color Emoji" !important; }
+
+.unic *, .unic ::after, .unic ::before { border: 0px solid rgb(226, 232, 24=
+0); }
+
+.unic hr { border-top-width: 1px; }
+
+.unic img { border-style: solid; }
+
+.unic textarea { resize: vertical; }
+
+.unic input::-webkit-input-placeholder, .unic textarea::-webkit-input-place=
+holder { color: rgb(160, 174, 192); }
+
+.unic input::placeholder, .unic textarea::placeholder { color: rgb(160, 174=
+, 192); }
+
+.unic [role=3D"button"], .unic button { cursor: pointer; }
+
+.unic table { border-collapse: collapse; }
+
+.unic h1, .unic h2, .unic h3, .unic h4, .unic h5, .unic h6 { font-size: inh=
+erit; font-weight: inherit; }
+
+.unic a { color: inherit; text-decoration: inherit; }
+
+.unic button, .unic input, .unic optgroup, .unic select, .unic textarea { c=
+olor: inherit; line-height: inherit; padding: 0px; }
+
+.unic code, .unic kbd, .unic pre, .unic samp { font-family: Menlo, Monaco, =
+Consolas, "Liberation Mono", "Courier New", monospace; }
+
+.unic audio, .unic canvas, .unic embed, .unic iframe, .unic img, .unic obje=
+ct, .unic svg, .unic video { display: block; vertical-align: middle; }
+
+.unic img, .unic video { height: auto; max-width: 100%; }
+
+.unic .container { width: 100%; }
+
+@media (min-width: 640px) {
+  .unic .container { max-width: 640px; }
+}
+
+@media (min-width: 768px) {
+  .unic .container { max-width: 768px; }
+}
+
+@media (min-width: 1024px) {
+  .unic .container { max-width: 1024px; }
+}
+
+@media (min-width: 1280px) {
+  .unic .container { max-width: 1280px; }
+}
+
+@media (min-width: 1536px) {
+  .unic .container { max-width: 1536px; }
+}
+
+.unic .visible { visibility: visible; }
+
+.unic .static { position: static; }
+
+.unic .fixed { position: fixed; }
+
+.unic .absolute { position: absolute; }
+
+.unic .relative { position: relative; }
+
+.unic .inset-x-0 { left: 0px; right: 0px; }
+
+.unic .inset-y-0 { bottom: 0px; top: 0px; }
+
+.unic .bottom-0 { bottom: 0px; }
+
+.unic .left-0 { left: 0px; }
+
+.unic .right-0 { right: 0px; }
+
+.unic .top-0 { top: 0px; }
+
+.unic .z-40 { z-index: 40; }
+
+.unic .z-50 { z-index: 50; }
+
+.unic .m-2 { margin: 8px; }
+
+.unic .m-auto { margin: auto; }
+
+.unic .mx-0 { margin-left: 0px; margin-right: 0px; }
+
+.unic .mx-1 { margin-left: 4px; margin-right: 4px; }
+
+.unic .mx-2 { margin-left: 8px; margin-right: 8px; }
+
+.unic .mb-2 { margin-bottom: 8px; }
+
+.unic .ml-4 { margin-left: 16px; }
+
+.unic .ml-auto { margin-left: auto; }
+
+.unic .mt-2 { margin-top: 8px; }
+
+.unic .mt-auto { margin-top: auto; }
+
+.unic .block { display: block; }
+
+.unic .inline { display: inline; }
+
+.unic .flex { display: flex; }
+
+.unic .table { display: table; }
+
+.unic .hidden { display: none; }
+
+.unic .h-3 { height: 12px; }
+
+.unic .h-32 { height: 128px; }
+
+.unic .h-4 { height: 16px; }
+
+.unic .h-40 { height: 160px; }
+
+.unic .h-5 { height: 20px; }
+
+.unic .h-64 { height: 256px; }
+
+.unic .h-full { height: 100%; }
+
+.unic .max-h-full { max-height: 100%; }
+
+.unic .w-1\/2 { width: 50%; }
+
+.unic .w-10 { width: 40px; }
+
+.unic .w-32 { width: 128px; }
+
+.unic .w-5 { width: 20px; }
+
+.unic .w-full { width: 100%; }
+
+.unic .max-w-2xl { max-width: 672px; }
+
+.unic .max-w-xl { max-width: 576px; }
+
+.unic .flex-1 { flex: 1 1 0%; }
+
+.unic .flex-auto { flex: 1 1 auto; }
+
+.unic .cursor-pointer { cursor: pointer; }
+
+.unic .flex-row { flex-direction: row; }
+
+.unic .flex-col { flex-direction: column; }
+
+.unic .flex-wrap { flex-wrap: wrap; }
+
+.unic .items-start { align-items: flex-start; }
+
+.unic .items-center { align-items: center; }
+
+.unic .justify-start { justify-content: flex-start; }
+
+.unic .justify-center { justify-content: center; }
+
+.unic .justify-between { justify-content: space-between; }
+
+.unic .overflow-scroll { overflow: scroll; }
+
+.unic .overflow-x-hidden { overflow-x: hidden; }
+
+.unic .rounded { border-radius: 4px; }
+
+.unic .rounded-full { border-radius: 9999px; }
+
+.unic .rounded-b-lg { border-bottom-left-radius: 8px; border-bottom-right-r=
+adius: 8px; }
+
+.unic .rounded-t-lg { border-top-left-radius: 8px; border-top-right-radius:=
+ 8px; }
+
+.unic .border { border-width: 1px; }
+
+.unic .border-b { border-bottom-width: 1px; }
+
+.unic .border-l { border-left-width: 1px; }
+
+.unic .border-r { border-right-width: 1px; }
+
+.unic .border-t { border-top-width: 1px; }
+
+.unic .border-solid { border-style: solid; }
+
+.unic .border-gray-300 { --tw-border-opacity: 1; border-color: rgb(209 213 =
+219/var(--tw-border-opacity,1)); }
+
+.unic .bg-gray-200 { --tw-bg-opacity: 1; background-color: rgb(229 231 235/=
+var(--tw-bg-opacity,1)); }
+
+.unic .bg-gray-300 { --tw-bg-opacity: 1; background-color: rgb(209 213 219/=
+var(--tw-bg-opacity,1)); }
+
+.unic .bg-gray-400 { --tw-bg-opacity: 1; background-color: rgb(156 163 175/=
+var(--tw-bg-opacity,1)); }
+
+.unic .bg-white { --tw-bg-opacity: 1; background-color: rgb(255 255 255/var=
+(--tw-bg-opacity,1)); }
+
+.unic .object-scale-down { object-fit: scale-down; }
+
+.unic .p-1 { padding: 4px; }
+
+.unic .p-2 { padding: 8px; }
+
+.unic .p-4 { padding: 16px; }
+
+.unic .p-6 { padding: 24px; }
+
+.unic .px-2 { padding-left: 8px; padding-right: 8px; }
+
+.unic .px-4 { padding-left: 16px; padding-right: 16px; }
+
+.unic .py-1 { padding-bottom: 4px; padding-top: 4px; }
+
+.unic .py-2 { padding-bottom: 8px; padding-top: 8px; }
+
+.unic .py-6 { padding-bottom: 24px; padding-top: 24px; }
+
+.unic .pb-0 { padding-bottom: 0px; }
+
+.unic .pb-2 { padding-bottom: 8px; }
+
+.unic .pr-1 { padding-right: 4px; }
+
+.unic .pr-2 { padding-right: 8px; }
+
+.unic .pt-4 { padding-top: 16px; }
+
+.unic .text-center { text-align: center; }
+
+.unic .align-middle { vertical-align: middle; }
+
+.unic .font-sans { font-family: ui-sans-serif, system-ui, sans-serif, "Appl=
+e Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; }
+
+.unic .text-lg { font-size: 18px; line-height: 28px; }
+
+.unic .text-sm { font-size: 14px; line-height: 20px; }
+
+.unic .text-xl { font-size: 20px; line-height: 28px; }
+
+.unic .text-xs { font-size: 12px; line-height: 16px; }
+
+.unic .font-bold { font-weight: 700; }
+
+.unic .text-black { --tw-text-opacity: 1; color: rgb(0 0 0/var(--tw-text-op=
+acity,1)); }
+
+.unic .text-blue-600 { --tw-text-opacity: 1; color: rgb(37 99 235/var(--tw-=
+text-opacity,1)); }
+
+.unic .text-gray-700 { --tw-text-opacity: 1; color: rgb(55 65 81/var(--tw-t=
+ext-opacity,1)); }
+
+.unic .text-gray-800 { --tw-text-opacity: 1; color: rgb(31 41 55/var(--tw-t=
+ext-opacity,1)); }
+
+.unic .underline { text-decoration-line: underline; }
+
+.unic .antialiased { -webkit-font-smoothing: antialiased; }
+
+.unic .shadow { --tw-shadow: 0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba=
+(0,0,0,.1); --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color),0 1px 2=
+px -1px var(--tw-shadow-color); }
+
+.unic .shadow, .unic .shadow-inner { box-shadow: var(--tw-ring-offset-shado=
+w,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow); }
+
+.unic .shadow-inner { --tw-shadow: inset 0 2px 4px 0 rgba(0,0,0,.05); --tw-=
+shadow-colored: inset 0 2px 4px 0 var(--tw-shadow-color); }
+
+.unic .shadow-md { --tw-shadow: 0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2p=
+x rgba(0,0,0,.1); --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color=
+),0 2px 4px -2px var(--tw-shadow-color); box-shadow: var(--tw-ring-offset-s=
+hadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow); }
+
+.unic .outline-none { outline: transparent solid 2px; outline-offset: 2px; =
+}
+
+.unic .filter { filter: var(--tw-blur) var(--tw-brightness) var(--tw-contra=
+st) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-satu=
+rate) var(--tw-sepia) var(--tw-drop-shadow); }
+
+.unic .hover\:bg-gray-400:hover { --tw-bg-opacity: 1; background-color: rgb=
+(156 163 175/var(--tw-bg-opacity,1)); }
+
+.unic .hover\:bg-gray-600:hover { --tw-bg-opacity: 1; background-color: rgb=
+(75 85 99/var(--tw-bg-opacity,1)); }
+
+.unic .hover\:text-white:hover { --tw-text-opacity: 1; color: rgb(255 255 2=
+55/var(--tw-text-opacity,1)); }
+
+.unic .hover\:no-underline:hover { text-decoration-line: none; }
+
+@media (min-width: 768px) {
+  .unic .md\:mx-2 { margin-left: 8px; margin-right: 8px; }
+  .unic .md\:mx-3 { margin-left: 12px; margin-right: 12px; }
+  .unic .md\:h-64 { height: 256px; }
+  .unic .md\:h-auto { height: auto; }
+  .unic .md\:w-1\/2 { width: 50%; }
+  .unic .md\:w-1\/4 { width: 25%; }
+  .unic .md\:flex-1 { flex: 1 1 0%; }
+  .unic .md\:flex-row { flex-direction: row; }
+  .unic .md\:pl-4 { padding-left: 16px; }
+  .unic .md\:text-base { font-size: 16px; line-height: 24px; }
+  .unic .md\:text-xl { font-size: 20px; line-height: 28px; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .unic .dark\:text-blue-500 { --tw-text-opacity: 1; color: rgb(59 130 246/=
+var(--tw-text-opacity,1)); }
+}
+
+div.unic ::-webkit-scrollbar { display: none; }
+
+.unic { color: rgba(0, 0, 0, 0.76); overflow: auto; }
+
+.unic, .unic li, .unic p { font-size: 14px; }
+
+.unic .h24 { height: 24px; }
+
+.unic label { width: auto; }
+
+.unic .svg { height: 100%; }
+
+.unic .logo, .unic .uniclogo { font-weight: 700; margin-top: -2px; max-heig=
+ht: 40px; }
+
+.unic .unic-mh { max-height: 30vh; }
+
+.unic :focus { outline: dotted thin; }
+
+.unic-bg { background-color: rgba(105, 105, 105, 0.75); }
+
+.unic .toggle__dot { left: -4px; top: -4px; transition: 0.3s ease-in-out; }
+
+.unic input:checked ~ .toggle__dot { background-color: rgb(72, 187, 120) !i=
+mportant; transform: translateX(120%); }
+
+.unic input:checked:disabled ~ .toggle__dot { background-color: rgb(157, 21=
+9, 182) !important; transform: translateX(120%); }
+
+#uniccmp { z-index: 2147483639; }
+
+#uniccmp-badge, .unic-badge { z-index: 2147483638; }
+
+.unic-badge { background-image: linear-gradient(37deg, rgb(199, 199, 199), =
+rgb(224, 224, 224)); border-radius: 4px; bottom: 10px; cursor: pointer; dis=
+play: block; height: 30px; left: 10px; outline: none; padding: 5px; positio=
+n: fixed; width: 30px; }
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-44c7051f-b740-484f-b8af-70a73aaacee0@mhtml.blink
+
+@charset "utf-8";
+
+.main-container.jsx-6db9eb81eddb18f9 { width: 100vw; height: 100vh; overflo=
+w: auto; }
+
+.spinner.jsx-6db9eb81eddb18f9 { width: 100%; height: 100%; display: flex; -=
+webkit-box-pack: center; justify-content: center; -webkit-box-align: center=
+; align-items: center; }
+
+.loader.jsx-6db9eb81eddb18f9 { opacity: 0.8; color: rgb(5, 86, 243); font-s=
+ize: 20vh; font-weight: bold; font-family: Consolas, Menlo, Monaco, monospa=
+ce; }
+
+.loader.jsx-6db9eb81eddb18f9 span.jsx-6db9eb81eddb18f9:nth-child(2n+1) { an=
+imation-delay: 0.4s; }
+
+.loader.jsx-6db9eb81eddb18f9 span.jsx-6db9eb81eddb18f9 { display: inline-bl=
+ock; animation: 0.4s ease-in-out 0s infinite alternate none running pulse; =
+}
+
+@-webkit-keyframes pulse {=20
+  100% { transform: scale(0.8); opacity: 0.5; }
+}
+
+@keyframes pulse {=20
+  100% { transform: scale(0.8); opacity: 0.5; }
+}
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-F1736B245C3630F6024B47B850CBED30@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"></head><body></body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-45D72CBE73B8AD863EC71BA424FB7EAA@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"></head><body></body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-C640179A15F748413A419D57286D4E19@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"></head><body></body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-200AD1B17ABAC770378795FECA76D94D@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"></head><body></body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-21F575FB2C5B9809A512ED2D1DA7B9CE@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"></head><body></body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-1089F150E5F0DDFB64FF75C13F6F2A89@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://securepubads.g.doubleclick.net/static/topics/topics_frame.html
+
+<!DOCTYPE html><html><head><meta http-equiv=3D"Content-Type" content=3D"tex=
+t/html; charset=3DUTF-8">
+   =20
+    <title>Topics Frame</title>
+    <meta http-equiv=3D"origin-trial" content=3D"Avh5Ny0XEFCyQ7+oNieXskUrqY=
+8edUzL5/XrwKlGjARQHW4TFRK+jVd5HnDIpY20n5OLHfgU4ku7x48N3uhG/A0AAABxeyJvcmlna=
+W4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiUHJpdmFjeVNhbmRi=
+b3hBZHNBUElzIiwiZXhwaXJ5IjoxNjk1MTY3OTk5LCJpc1N1YmRvbWFpbiI6dHJ1ZX0=3D">
+   =20
+  </head>
+  <body>
+
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-C172367C966549AEBE67022179A6DA6D@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://gumi.criteo.com/syncframe?origin=publishertagids&topUrl=www.programiz.com&gdpr=0&gdpr_consent=&gpp=DBAA&gpp_sid=-1#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22www.programiz.com%22,%22topUrl%22:%22www.programiz.com%22,%22version%22:162,%22origin%22:%22publishertagids%22,%22requestId%22:%220.5737616972249585%22}
+
+<!DOCTYPE html><html><head><meta http-equiv=3D"Content-Type" content=3D"tex=
+t/html; charset=3DUTF-8">
+   =20
+   =20
+</head>
+<body>
+
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-7E189C7107D50B8C5A9C812BE5B94B1F@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://prebid.a-mo.net/isyn?gdpr_consent=&gdpr=0&us_privacy=1---&gpp=&gpp_sid=
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8">
+
+</head><body marginwidth=3D"0" marginheight=3D"0"></body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-F42FCF6651B5A106F7593C5B7B2D471A@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://ads.pubmatic.com/AdServer/js/user_sync.html?kdntuid=1&p=158261&us_privacy=1---
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3Dwindows-1252"></head><body marginwidth=3D"0" marginheight=3D"0"></body><=
+/html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-7A44CD0F00EF6438479DBF5D6CC06799@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://onetag-sys.com/usync/?cb=1756873073365&us_privacy=1---
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8">
+   =20
+    <title>Sync Pixels</title>
+</head>
+<body marginwidth=3D"0" marginheight=3D"0">
+
+
+
+
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-962F4F4BF537A603AF7F35FB21ECC053@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://hbx.media.net/checksync.php?vsSync=1&cs=8&cv=31&https=1&cid=8CUPEPKI9&prvid=2034%2C2033%2C2076%2C2030%2C590%2C2073%2C112%2C2029%2C233%2C2028%2C2027%2C2026%2C236%2C313%2C237%2C117%2C359%2C636%2C319%2C51%2C55%2C99%2C2045%2C2043%2C2120%2C2040%2C122%2C244%2C2039%2C3007%2C246%2C4%2C126%2C203%2C404%2C9%2C649%2C2055%2C2099%2C173%2C294%2C251%2C132%2C374%2C178%2C255%2C3018%2C214%2C3016%2C2124%2C413%2C337%2C338%2C459%2C70%2C77%2C20000%2C2022%2C2021%2C262%2C460%2C186%2C461%2C462%2C222%2C345%2C468%2C10000%2C80%2C229%2C307%2C626&itype=PREBID&purpose1=1&gdprconsent=1&gdpr=0&coppa=0&usp_status=0&usp_consent=1&uspstring=1---
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"></head> <body marginwidth=3D"0" marginheight=3D"0"> </body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-E7F75FC3A422554D13FF1E62ECD10730@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://acdn.adnxs.com/dmp/async_usersync.html
+
+<!DOCTYPE html><html><head><meta http-equiv=3D"Content-Type" content=3D"tex=
+t/html; charset=3Dwindows-1252">
+</head>
+<body marginwidth=3D"0" marginheight=3D"0">
+
+
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-1B05DCB4B1FA5B02F17032EAB6E90F6B@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://js-sec.indexww.com/um/ixmatch.html
+
+<!DOCTYPE html><html><head><meta http-equiv=3D"Content-Type" content=3D"tex=
+t/html; charset=3DUTF-8"></head><body marginwidth=3D"0" marginheight=3D"0">=
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-78C67583B3724D16954CA7A16CBBE0F7@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://eus.rubiconproject.com/usync.html?us_privacy=1---
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.=
+w3.org/TR/html4/loose.dtd"><!-- Copyright Magnite 2024 --><html><head><meta=
+ http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dwindows-1252">
+    <title>User-Sync</title>
+</head>
+<body marginwidth=3D"0" marginheight=3D"0">
+   =20
+
+
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-ED2C35727E899ADAE770CE05C27D0B11@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://public.servenobid.com/sync.html?usp_consent=1---
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3Dwindows-1252"><link rel=3D"icon" href=3D"data:,"></head><body marginwidt=
+h=3D"0" marginheight=3D"0"><iframe src=3D"cid:frame-CAC411B2ACE709C888B4F35=
+CB0B266D6@mhtml.blink" style=3D"display: none;"></iframe><iframe src=3D"cid=
+:frame-8F6BB8B8376C90B435E9628E1DC76341@mhtml.blink" style=3D"display: none=
+;"></iframe><iframe src=3D"cid:frame-37625BF0A1A3E96A667298FECEFF74E2@mhtml=
+.blink" style=3D"display: none;"></iframe><iframe src=3D"cid:frame-3728F4F4=
+BB5D12876B4B4C5081311E76@mhtml.blink" style=3D"display: none;"></iframe><if=
+rame src=3D"cid:frame-D1F50E061F18DA6BCD7896FE85BBBEDC@mhtml.blink" style=
+=3D"display: none;"></iframe><iframe src=3D"cid:frame-9EDBB8461EC794AEF28A7=
+D22751A6B78@mhtml.blink" style=3D"display: none;"></iframe><iframe src=3D"c=
+id:frame-A582F0419F9FDE28F032E5CDC961455C@mhtml.blink" style=3D"display: no=
+ne;"></iframe></body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-267085ED2FDACEEDB03AE49CEF3129A0@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://s.amazon-adsystem.com/iu3?cm3ppd=1&d=dtb-pub&csif=t&gdpr=0&dl=n-adobe3pb_n-LoopMe_rx_n-MediaNet_n-Beeswax_smrt_n-inmobi_n-opera3pb_n-onetag_rbd_an-db5_3lift_n-Outbrain&dcc=t
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3Dwindows-1252"></head><body style=3D"background-color:transparent">
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-74F8A27C3940251491955546A22A92F2@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://gumi.criteo.com/syncframe?origin=publishertag&topUrl=www.programiz.com&gdpr=0&gdpr_consent=&us_privacy=1---&gpp=DBAA&gpp_sid=-1#{%22uid%22:{%22origin%22:0},%22lwid%22:{%22origin%22:0},%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22sid%22:{%22origin%22:0},%22tld%22:%22www.programiz.com%22,%22topUrl%22:%22www.programiz.com%22,%22version%22:144,%22cw%22:false,%22lsw%22:false,%22origin%22:%22publishertag%22,%22requestId%22:%220.9613587768541306%22}
+
+<!DOCTYPE html><html><head><meta http-equiv=3D"Content-Type" content=3D"tex=
+t/html; charset=3DUTF-8">
+   =20
+   =20
+</head>
+<body>
+
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-4CAA82B519691686ED8E7169B24FA64A@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.google.com/recaptcha/api2/aframe
+
+<!DOCTYPE html><html><head><meta http-equiv=3D"Content-Type" content=3D"tex=
+t/html; charset=3DUTF-8"></head><body><img src=3D"https://pagead2.googlesyn=
+dication.com/pagead/sodar?id=3Dsodar2&amp;v=3D237&amp;li=3Dgpt_m20250828010=
+1&amp;jk=3D7580010443855980&amp;rc=3D"></body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-CAC411B2ACE709C888B4F35CB0B266D6@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://hde.tynt.com/deb/?m=xch&rt=html&id=0010b00002Mq2FYAAZ&ru=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.programiz.com%252F%26pid%3D304%26uid%3D33XUSERID33X&b=1
+
+<!DOCTYPE html><html><head><meta http-equiv=3D"Content-Type" content=3D"tex=
+t/html; charset=3Dwindows-1252"></head><body></body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-8F6BB8B8376C90B435E9628E1DC76341@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://eus.rubiconproject.com/usync.html?p=duration_media&endpoint=us-east
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.=
+w3.org/TR/html4/loose.dtd"><!-- Copyright Magnite 2024 --><html><head><meta=
+ http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dwindows-1252">
+    <title>User-Sync</title>
+</head>
+<body>
+   =20
+
+
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-37625BF0A1A3E96A667298FECEFF74E2@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://g2.gumgum.com/usync/13926?gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.programiz.com%252F%26pid%3D309%26uid%3D
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"><title></title></head><body>
+<img src=3D"https://secure.adnxs.com/getuid?https://usersync.gumgum.com/use=
+rsync?b=3Dapn&amp;i=3D$UID" style=3D"display:none;">
+<img src=3D"https://x.bidswitch.net/sync?ssp=3Dgumgum2&amp;user_id=3Da_e263=
+2269-68cb-4ab9-b56f-4f9633157d10&amp;gdpr=3D0&amp;gdpr_consent=3D&amp;us_pr=
+ivacy=3D1---" style=3D"display:none;">
+<iframe src=3D"cid:frame-C9EF4646B8E5F2B0F855BED29660245D@mhtml.blink" styl=
+e=3D"display:none;"></iframe>
+<img src=3D"https://us-u.openx.net/w/1.0/cm?_=3D{CACHEBUSTER}&amp;id=3D47f3=
+1213-389c-4904-aaa6-9b11aab9c211&amp;gdpr=3D0&amp;gdpr_consent=3D&amp;us_pr=
+ivacy=3D1---&amp;r=3Dhttps%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dopx=
+%26i%3D" style=3D"display:none;">
+<img src=3D"https://sync.srv.stackadapt.com/sync?nid=3D1&amp;gdpr=3D0&amp;g=
+dpr_consent=3D" style=3D"display:none;">
+<iframe src=3D"cid:frame-7001BCA9E8A14FC455D2336827BDED99@mhtml.blink" styl=
+e=3D"display:none;"></iframe>
+<iframe src=3D"cid:frame-14136D5094CF545155234D4304D9DA67@mhtml.blink" styl=
+e=3D"display:none;"></iframe>
+<iframe src=3D"cid:frame-E72BEE91AC1355737F937E677328D2F7@mhtml.blink" styl=
+e=3D"display:none;"></iframe>
+<img src=3D"https://pr-bh.ybp.yahoo.com/sync/gumgum?gdpr=3D0&amp;gdpr_conse=
+nt=3D" style=3D"display:none;">
+<img src=3D"https://sync.ipredictive.com/d/sync/cookie/generic?partner=3Dgu=
+mgum&amp;cspid=3D9&amp;append=3D1&amp;cb=3D${ADELPHIC_CACHE_BUSTER}&amp;gdp=
+r=3D0&amp;gdpr_consent=3D&amp;us_privacy=3D1---&amp;redirect=3Dhttps%3A%2F%=
+2Fusersync.gumgum.com%2Fusersync%3Fb%3Dvnt%26i%3D" style=3D"display:none;">
+<iframe src=3D"cid:frame-5AD8FFB4D05A818FB11365AB22BA7CC9@mhtml.blink" styl=
+e=3D"display:none;"></iframe>
+<iframe src=3D"cid:frame-0B4CE667E4539E6DAFBE2F381387A7CE@mhtml.blink" styl=
+e=3D"display:none;"></iframe>
+<img src=3D"https://match.deepintent.com/usersync/142?redir=3Dhttps%3A%2F%2=
+Fusersync.gumgum.com%2Fusersync%3Fb%3Ddit%26i%3D%24%7BDI_USER_ID%7D" style=
+=3D"display:none;">
+<img src=3D"https://b1sync.zemanta.com/usersync/gumgum/?puid=3Da_e2632269-6=
+8cb-4ab9-b56f-4f9633157d10&amp;gdpr=3D0&amp;gdpr_consent=3D&amp;us_privacy=
+=3D1---&amp;cb=3Dhttps%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dzem%26i=
+%3D__ZUID__" style=3D"display:none;">
+<iframe src=3D"cid:frame-7AC2C719998B9C3F882D137F42411117@mhtml.blink" styl=
+e=3D"display:none;"></iframe>
+<img src=3D"https://bh.contextweb.com/bh/rtset?pid=3D558355&amp;ev=3D1&amp;=
+us_privacy=3D1---&amp;gpp=3D&amp;gpp_sid=3D&amp;rurl=3Dhttps%3A%2F%2Frtb.gu=
+mgum.com%2Fusersync%3Fb%3Dpln%26i%3D%25%25VGUID%25%25" style=3D"display:non=
+e;">
+<img src=3D"https://ssbsync.smartadserver.com/api/sync?callerId=3D15&amp;re=
+directUri=3Dhttps%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dsad%26i%3D%5=
+Bssb_sync_pid%5D&amp;gdpr=3D0&amp;gdpr_consent=3D" style=3D"display:none;">
+<img src=3D"https://ads.servenobid.com/sync?origin=3Dhttps%3A%2F%2Fwww.prog=
+ramiz.com%2F&amp;pid=3D309&amp;uid=3Da_e2632269-68cb-4ab9-b56f-4f9633157d10=
+" style=3D"display:none;">
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: image/gif
+Content-Transfer-Encoding: base64
+Content-Location: https://ssbsync.smartadserver.com/api/sync?callerId=15&redirectUri=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dsad%26i%3D%5Bssb_sync_pid%5D&gdpr=0&gdpr_consent=
+
+R0lGODlhAQABAIAAAP///wAAACwAAAAAAQABAAACAkQBADs=
+
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: image/gif
+Content-Transfer-Encoding: base64
+Content-Location: https://pr-bh.ybp.yahoo.com/sync/gumgum?gdpr=0&gdpr_consent=
+
+R0lGODlhAQABAIAAAP///wAAACwAAAAAAQABAAACAkQBADs=
+
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: image/gif
+Content-Transfer-Encoding: base64
+Content-Location: https://us-u.openx.net/w/1.0/cm?_={CACHEBUSTER}&id=47f31213-389c-4904-aaa6-9b11aab9c211&gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dopx%26i%3D
+
+R0lGODlhAQABAIAAAP///wAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==
+
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: image/gif
+Content-Transfer-Encoding: base64
+Content-Location: https://secure.adnxs.com/getuid?https://usersync.gumgum.com/usersync?b=apn&i=$UID
+
+R0lGODlhAQABAIAAAP///wAAACwAAAAAAQABAAACAkQBADs=
+
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-3728F4F4BB5D12876B4B4C5081311E76@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://onetag-sys.com/usync/?pubId=694e68b73971b58&gdpr=0&gdpr_consent=&us_privacy=1---&https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.programiz.com%252F%26pid%3D318%26uid%3D
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8">
+   =20
+    <title>Sync Pixels</title>
+</head>
+<body>
+
+
+
+
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-D1F50E061F18DA6BCD7896FE85BBBEDC@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://ssbsync.smartadserver.com/api/sync?callerId=9&gdpr=0&gdpr_consent=&us_privacy=1---&&redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.programiz.com%252F%26pid%3D317%26uid%3D%24UID
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3Dwindows-1252"></head><body><img src=3D"https://ads.servenobid.com/sync?p=
+id=3D317&amp;uid=3D1802635106750825165&amp;gdpr=3D0&amp;gdpr_consent=3D">
+<img src=3D"https://dsp-cookie.adfarm1.adition.com/?ssp=3D5&amp;gdpr=3D0&am=
+p;gdpr_consent=3D">
+<img src=3D"https://match.sharethrough.com/universal/v1?supply_id=3Dv5hJK9S=
+l&amp;gdpr=3D0&amp;gdpr_consent=3D">
+<img src=3D"https://pxl.iqm.com/i/ck/equativ?cid=3DSMART_USER_ID&amp;redir=
+=3Dhttps%3A%2F%2Frtb-csync.smartadserver.com%2Fredir%2F%3Fissi%3D1%26partne=
+rid%3D154%26partneruserid%3D%7BIQM_COOKIE%7D&amp;gdpr=3D0&amp;gdpr_consent=
+=3D">
+<img src=3D"https://bh.contextweb.com/bh/rtset?pid=3D560288&amp;ev=3D1&amp;=
+rurl=3Dhttps%3A%2F%2Frtb-csync.smartadserver.com%2Fredir%2F%3Fissi%3D1%26pa=
+rtnerid%3D92%26partneruserid%3D%25%25VGUID%25%25&amp;gdpr=3D0&amp;gdpr_cons=
+ent=3D">
+
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: image/gif
+Content-Transfer-Encoding: base64
+Content-Location: https://pxl.iqm.com/i/ck/equativ?cid=SMART_USER_ID&redir=https%3A%2F%2Frtb-csync.smartadserver.com%2Fredir%2F%3Fissi%3D1%26partnerid%3D154%26partneruserid%3D%7BIQM_COOKIE%7D&gdpr=0&gdpr_consent=
+
+R0lGODlhAQABAIAAAP///wAAACH5BAEUAAAALAAAAAABAAEAAAICRAEAOw==
+
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: image/gif
+Content-Transfer-Encoding: base64
+Content-Location: https://dsp-cookie.adfarm1.adition.com/?ssp=5&gdpr=0&gdpr_consent=
+
+R0lGODlhAQABAIAAAP///wAAACH5BAEUAAAALAAAAAABAAEAAAICRAEAOw==
+
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-9EDBB8461EC794AEF28A7D22751A6B78@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://ads.pubmatic.com/AdServer/js/user_sync.html?p=162412&userIdMacro=PM_UID&gdpr=0&gdpr_consent=&us_privacy=1---&&predirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Fpid%3D316%26uid%3DPM_UID
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3Dwindows-1252"></head><body></body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-A582F0419F9FDE28F032E5CDC961455C@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://cs-server-s2s.yellowblue.io/sync-iframe?gdpr=0&gdpr_consent=&us_privacy=1---&&redirect=https%3A%2F%2Fads.servenobid.com%2Fsync%3Forigin%3Dhttps%253A%252F%252Fwww.programiz.com%252F%26pid%3D352%26uid%3D%7BpartnerId%7D
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3Dwindows-1252"><title></title></head><body><img src=3D"https://ads.serven=
+obid.com/sync?origin=3Dhttps%3A%2F%2Fwww.programiz.com%2F&amp;pid=3D352&amp=
+;uid=3DDYOBvc19Cp_s" style=3D"display:none;"></body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: image/gif
+Content-ID: <frame-C9EF4646B8E5F2B0F855BED29660245D@mhtml.blink>
+Content-Transfer-Encoding: base64
+Content-Location: https://c1.adform.net/serving/cookie/match?CC=1&party=1301&gdpr=0&gdpr_consent=
+
+R0lGODlhAQABAID/AP///wAAACwAAAAAAQABAAACAkQBADs=
+
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: image/png
+Content-ID: <frame-7001BCA9E8A14FC455D2336827BDED99@mhtml.blink>
+Content-Transfer-Encoding: base64
+Content-Location: https://cm.g.doubleclick.net/pixel?google_nid=gumgum_dbm&google_hm=YV9lMjYzMjI2OS02OGNiLTRhYjktYjU2Zi00Zjk2MzMxNTdkMTA=&gdpr=0&gdpr_consent=&google_redir=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dgdv
+
+iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABmJLR0QA/wD/AP+gvaeTAAAACXBI
+WXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH1wUdDQ0tUdU3bgAAAB10RVh0Q29tbWVudABDcmVhdGVk
+IHdpdGggVGhlIEdJTVDvZCVuAAAADUlEQVQI12OoaXnlAAAFlQIrA6Le9wAAAABJRU5ErkJgggo=
+
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-14136D5094CF545155234D4304D9DA67@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://ads.pubmatic.com/AdServer/js/user_sync.html?predirect=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dpbm%26i%3D&gdpr=0&gdprConsent=
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3Dwindows-1252"></head><body></body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: image/gif
+Content-ID: <frame-E72BEE91AC1355737F937E677328D2F7@mhtml.blink>
+Content-Transfer-Encoding: base64
+Content-Location: https://match.adsrvr.org/track/cmb/generic?ttd_pid=gumgum&ttd_tpi=1&gdpr=0&gdpr_consent=
+
+R0lGODlhAQABAIEAAAAAAP///wAAAAAAACH/C05FVFNDQVBFMi4wAwEBAAAh+QQBAAAAACwAAAAA
+AQABAAAIBAABBAQAOw==
+
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: image/gif
+Content-ID: <frame-5AD8FFB4D05A818FB11365AB22BA7CC9@mhtml.blink>
+Content-Transfer-Encoding: base64
+Content-Location: https://usersync.gumgum.com/usersync?b=sus&i=aLfBnsCo8X0AAAypqtgAAAAA
+
+R0lGODlhAQABAIAAAP///wAAACwAAAAAAQABAAACAkQBADs=
+
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: image/gif
+Content-ID: <frame-0B4CE667E4539E6DAFBE2F381387A7CE@mhtml.blink>
+Content-Transfer-Encoding: base64
+Content-Location: https://creativecdn.com/cm-notify?pi=gumgum&tc=1
+
+R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7
+
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs----
+Content-Type: text/html
+Content-ID: <frame-7AC2C719998B9C3F882D137F42411117@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://eus.rubiconproject.com/usync.html?p=gumgum
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.=
+w3.org/TR/html4/loose.dtd"><!-- Copyright Magnite 2024 --><html><head><meta=
+ http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dwindows-1252">
+    <title>User-Sync</title>
+</head>
+<body>
+   =20
+
+
+</body></html>
+------MultipartBoundary--0e33PAkITxS5ymQw2qosUXV3PtIJoX25R45SA81DCs------
